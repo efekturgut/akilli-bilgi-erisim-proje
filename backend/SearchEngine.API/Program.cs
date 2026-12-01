@@ -19,6 +19,7 @@ builder.Services.AddSingleton<IProductRepository>(sp =>
 builder.Services.AddSingleton<IProductService, ProductService>();
 builder.Services.AddSingleton<ITextPreprocessor, SearchEngine.Business.Preprocessing.TextPreprocessor>();
 builder.Services.AddSingleton<IZoneIndexService, SearchEngine.Business.Indexing.ZoneIndexService>();
+builder.Services.AddSingleton<IWeightedZoneScorer, SearchEngine.Business.Ranking.WeightedZoneScorer>();
 builder.Services.AddProblemDetails();
 builder.Services.AddSwaggerGen();
 
