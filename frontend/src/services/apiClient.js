@@ -4,6 +4,10 @@ async function handleResponse(response) {
     const error = new Error(`API isteği başarısız oldu (HTTP ${response.status}).`)
     // Çağıran taraf (ör. 404 → "Ürün bulunamadı") duruma göre karar verebilsin.
     error.status = response.status
+    if (response.status === 400) {
+      const problem = await response.json().catch(() => null)
+      if (typeof problem?.detail === 'string') error.detail = problem.detail
+    }
     throw error
   }
 
