@@ -18,10 +18,12 @@ builder.Services.AddSingleton<IProductRepository>(sp =>
     new InMemoryProductRepository(sp.GetRequiredService<JsonProductLoader>(), productsFilePath));
 builder.Services.AddSingleton<IProductService, ProductService>();
 builder.Services.AddSingleton<ITextPreprocessor, SearchEngine.Business.Preprocessing.TextPreprocessor>();
+builder.Services.AddSingleton<IZoneIndexService, SearchEngine.Business.Indexing.ZoneIndexService>();
 builder.Services.AddProblemDetails();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
+_ = app.Services.GetRequiredService<IZoneIndexService>();
 
 app.UseExceptionHandler();
 app.UseStatusCodePages();
