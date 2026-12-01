@@ -18,6 +18,9 @@ export default function Header() {
           <NavLink to="/indexing" className="nav-link">
             İndeks
           </NavLink>
+          <NavLink to="/ranking" className="nav-link">
+            Sıralama
+          </NavLink>
         </nav>
       </div>
     </header>
