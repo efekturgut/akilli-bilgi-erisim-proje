@@ -1,0 +1,19 @@
+import { Link, NavLink } from 'react-router-dom'
+
+// Sitenin üst kısmı: proje adı (ana sayfaya link) ve ana gezinme bağlantıları.
+export default function Header() {
+  return (
+    <header className="site-header">
+      <div className="container site-header-inner">
+        <Link to="/" className="site-title">
+          Ürün Arama Motoru
+        </Link>
+        <nav aria-label="Ana gezinme">
+          <NavLink to="/products" className="nav-link">
+            Ürünler
+          </NavLink>
+        </nav>
+      </div>
+    </header>
+  )
+}
