@@ -17,6 +17,7 @@ builder.Services.AddSingleton<JsonProductLoader>();
 builder.Services.AddSingleton<IProductRepository>(sp =>
     new InMemoryProductRepository(sp.GetRequiredService<JsonProductLoader>(), productsFilePath));
 builder.Services.AddSingleton<IProductService, ProductService>();
+builder.Services.AddSingleton<ITextPreprocessor, SearchEngine.Business.Preprocessing.TextPreprocessor>();
 builder.Services.AddProblemDetails();
 builder.Services.AddSwaggerGen();
 

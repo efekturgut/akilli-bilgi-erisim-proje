@@ -3,6 +3,7 @@ import MainLayout from './layouts/MainLayout.jsx'
 import HomePage from './pages/HomePage.jsx'
 import ProductsPage from './pages/ProductsPage.jsx'
 import ProductDetailPage from './pages/ProductDetailPage.jsx'
+import PreprocessingPage from './pages/PreprocessingPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
 
 // Uygulama yönlendirmesi: tüm sayfalar MainLayout içinde gösterilir.
@@ -14,7 +15,8 @@ export default function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/products/:id" element={<ProductDetailPage />} />
-          <Route path="*" element={<NotFoundPage />} />
+          <Route path="/preprocessing" element={<PreprocessingPage />} />
+          <Route path="*"element={<NotFoundPage />} />
         </Route>
       </Routes>
     </BrowserRouter>
