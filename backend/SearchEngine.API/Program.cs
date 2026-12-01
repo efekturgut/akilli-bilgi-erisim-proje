@@ -1,5 +1,22 @@
+using SearchEngine.Business.Products;
+using SearchEngine.Core.Interfaces;
+using SearchEngine.DataAccess.Loaders;
+using SearchEngine.DataAccess.Repositories;
+
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
+
+// Veri dosyası yolu, çalışma dizininden bağımsız olsun diye ContentRootPath'e göre çözülür.
+var productsFilePath = Path.GetFullPath(Path.Combine(
+    builder.Environment.ContentRootPath,
+    builder.Configuration["Data:ProductsFilePath"]
+        ?? throw new InvalidOperationException("Data:ProductsFilePath yapılandırması eksik.")));
+
+// Ürünler bellekte bir kez yüklenir; bu yüzden tüm servisler Singleton.
+builder.Services.AddSingleton<JsonProductLoader>();
+builder.Services.AddSingleton<IProductRepository>(sp =>
+    new InMemoryProductRepository(sp.GetRequiredService<JsonProductLoader>(), productsFilePath));
+builder.Services.AddSingleton<IProductService, ProductService>();
 builder.Services.AddProblemDetails();
 builder.Services.AddSwaggerGen();
 
