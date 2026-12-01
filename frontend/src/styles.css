@@ -182,3 +182,53 @@ button:disabled {
 .error-box p {
   margin: 0 0 0.75rem;
 }
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #2a5b8a;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.product-detail {
+  padding: 1.5rem;
+  border: 1px solid #c9d8e6;
+  border-radius: 0.75rem;
+  background: white;
+}
+
+.product-detail p {
+  margin: 0.375rem 0 0;
+}
+
+.product-detail h2 {
+  margin-top: 1.5rem;
+}
+
+.product-detail-meta {
+  color: #52657a;
+}
+
+.product-detail-price {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.product-detail-description {
+  line-height: 1.6;
+}
+
+.review-list {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.review-list li {
+  padding: 0.75rem 0;
+  border-top: 1px solid #e3ebf3;
+}
