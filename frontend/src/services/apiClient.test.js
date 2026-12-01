@@ -20,5 +20,6 @@ describe('getJson', () => {
     vi.stubGlobal('fetch', vi.fn().mockResolvedValue(new Response(null, { status: 503 })))
 
     await expect(getJson('/health')).rejects.toThrow('HTTP 503')
+    await expect(getJson('/health')).rejects.toMatchObject({ status: 503 })
   })
 })
