@@ -1,5 +1,22 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import MainLayout from './layouts/MainLayout.jsx'
 import HomePage from './pages/HomePage.jsx'
+import ProductsPage from './pages/ProductsPage.jsx'
+import ProductDetailPage from './pages/ProductDetailPage.jsx'
+import NotFoundPage from './pages/NotFoundPage.jsx'
 
+// Uygulama yönlendirmesi: tüm sayfalar MainLayout içinde gösterilir.
 export default function App() {
-  return <HomePage />
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<MainLayout />}>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/products" element={<ProductsPage />} />
+          <Route path="/products/:id" element={<ProductDetailPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  )
 }
