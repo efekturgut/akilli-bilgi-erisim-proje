@@ -15,6 +15,9 @@ export default function Header() {
           <NavLink to="/preprocessing" className="nav-link">
             Metin İşleme
           </NavLink>
+          <NavLink to="/indexing" className="nav-link">
+            İndeks
+          </NavLink>
         </nav>
       </div>
     </header>
