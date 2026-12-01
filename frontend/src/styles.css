@@ -58,3 +58,177 @@ button:disabled {
   opacity: 0.65;
   cursor: default;
 }
+
+/* --- Ortak layout stilleri --- */
+
+.container {
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* Footer'ı kısa sayfalarda da en altta tutar */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout-main {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding-block: 2rem;
+}
+
+.site-header {
+  border-bottom: 1px solid #c9d8e6;
+  background: white;
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.5rem;
+}
+
+.site-title {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-link {
+  color: #2a5b8a;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  text-decoration: underline;
+}
+
+.site-footer {
+  padding-block: 1rem;
+  border-top: 1px solid #c9d8e6;
+  color: #52657a;
+  font-size: 0.875rem;
+}
+
+/* --- Ürün listesi --- */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+.product-card {
+  padding: 1rem;
+  border: 1px solid #c9d8e6;
+  border-radius: 0.75rem;
+  background: white;
+}
+
+.product-card p {
+  margin: 0.375rem 0 0;
+}
+
+.product-card-title {
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.product-card-title a {
+  color: #2a5b8a;
+  text-decoration: none;
+}
+
+.product-card-title a:hover {
+  text-decoration: underline;
+}
+
+.product-card-meta {
+  color: #52657a;
+  font-size: 0.875rem;
+}
+
+.product-card-price {
+  font-weight: 700;
+}
+
+.product-card-rating span {
+  color: #52657a;
+  font-size: 0.875rem;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.error-box {
+  padding: 1rem;
+  border: 1px solid #e0b4b4;
+  border-radius: 0.75rem;
+  background: #fdf3f3;
+  color: #9c2c2c;
+}
+
+.error-box p {
+  margin: 0 0 0.75rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #2a5b8a;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.product-detail {
+  padding: 1.5rem;
+  border: 1px solid #c9d8e6;
+  border-radius: 0.75rem;
+  background: white;
+}
+
+.product-detail p {
+  margin: 0.375rem 0 0;
+}
+
+.product-detail h2 {
+  margin-top: 1.5rem;
+}
+
+.product-detail-meta {
+  color: #52657a;
+}
+
+.product-detail-price {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.product-detail-description {
+  line-height: 1.6;
+}
+
+.review-list {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.review-list li {
+  padding: 0.75rem 0;
+  border-top: 1px solid #e3ebf3;
+}

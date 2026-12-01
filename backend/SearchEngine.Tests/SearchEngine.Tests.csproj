@@ -17,5 +17,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SearchEngine.API\SearchEngine.API.csproj" />
+    <ProjectReference Include="..\SearchEngine.Business\SearchEngine.Business.csproj" />
+    <ProjectReference Include="..\SearchEngine.DataAccess\SearchEngine.DataAccess.csproj" />
   </ItemGroup>
 </Project>

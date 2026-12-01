@@ -37,7 +37,7 @@ export default function HomePage() {
   }
 
   return (
-    <main className="home">
+    <div className="home">
       <h1>Ürün Arama Motoru</h1>
       <section className="connection" aria-labelledby="connection-title">
         <h2 id="connection-title">API durumu</h2>
@@ -48,6 +48,6 @@ export default function HomePage() {
           Bağlantıyı kontrol et
         </button>
       </section>
-    </main>
+    </div>
   )
 }
