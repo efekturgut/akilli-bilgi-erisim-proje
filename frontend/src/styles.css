@@ -232,3 +232,113 @@ button:disabled {
   padding: 0.75rem 0;
   border-top: 1px solid #e3ebf3;
 }
+
+/* --- Metin işleme --- */
+
+.site-header nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.panel {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #c9d8e6;
+  border-radius: 0.75rem;
+  background: white;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.preprocess-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.preprocess-form-inline {
+  flex-direction: row;
+}
+
+.preprocess-form textarea,
+.preprocess-form input {
+  padding: 0.5rem;
+  border: 1px solid #c9d8e6;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+.preprocess-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.analysis-result {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0;
+}
+
+.analysis-result dt {
+  color: #52657a;
+  font-weight: 600;
+}
+
+.analysis-result dd {
+  margin: 0;
+}
+
+/* Token etiketleri (chip) */
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chip {
+  padding: 0.125rem 0.5rem;
+  border: 1px solid #b7cde2;
+  border-radius: 999px;
+  background: #e8f1fa;
+  font-size: 0.8125rem;
+}
+
+/* Çıkarılan stop-word'ler: soluk ve üstü çizili */
+.chip-stopword {
+  border-color: #dde3e9;
+  background: #f5f7f9;
+  color: #8a99a8;
+  text-decoration: line-through;
+}
+
+.token-empty {
+  color: #8a99a8;
+}
+
+.zone-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.zone-table caption {
+  margin-bottom: 0.5rem;
+  color: #52657a;
+  text-align: left;
+}
+
+.zone-table th,
+.zone-table td {
+  padding: 0.5rem;
+  border-top: 1px solid #e3ebf3;
+  text-align: left;
+  vertical-align: top;
+}
