@@ -10,12 +10,24 @@ const RATING_CHOICES = [
   { label: '4.5+', value: 4.5 },
 ]
 
+// URL'deki değeri listedeki orijinal yazıma çevirir (harf duyarsız: "samsung" → "Samsung").
+// Listede olmayan değer olduğu gibi kalır.
+function toOriginalSpelling(values, facets) {
+  return values.map(
+    (value) =>
+      facets.find((facet) => facet.value.toLocaleLowerCase('tr-TR') === value.toLocaleLowerCase('tr-TR'))
+        ?.value ?? value,
+  )
+}
+
 // Fiyat input'ları metin olarak tutulur; boş bırakılan alan "sınır yok" demektir.
-function toDraft(filters) {
+function toDraft(filters, options) {
   return {
     ...filters,
     minPrice: filters.minPrice ?? '',
     maxPrice: filters.maxPrice ?? '',
+    categories: toOriginalSpelling(filters.categories, options.categories),
+    brands: toOriginalSpelling(filters.brands, options.brands),
   }
 }
 
@@ -33,12 +45,12 @@ function toggle(list, value) {
 // "Filtrele"ye basılınca onApply ile dışarı verilir.
 export default function FilterPanel({ options, value, onApply, onClear }) {
   const panelId = useId()
-  const [draft, setDraft] = useState(() => toDraft(value))
+  const [draft, setDraft] = useState(() => toDraft(value, options))
   const [brandQuery, setBrandQuery] = useState('')
   const [showAllBrands, setShowAllBrands] = useState(false)
 
   // Dışarıdaki filtre değişirse (ör. tarayıcıda geri) taslak da güncellenir.
-  useEffect(() => setDraft(toDraft(value)), [value])
+  useEffect(() => setDraft(toDraft(value, options)), [value, options])
 
   const query = brandQuery.trim().toLocaleLowerCase('tr-TR')
   const matchingBrands = options.brands.filter((brand) =>
@@ -57,7 +69,7 @@ export default function FilterPanel({ options, value, onApply, onClear }) {
   }
 
   const handleClear = () => {
-    setDraft(toDraft(emptyFilters))
+    setDraft(toDraft(emptyFilters, options))
     setBrandQuery('')
     onClear()
   }
