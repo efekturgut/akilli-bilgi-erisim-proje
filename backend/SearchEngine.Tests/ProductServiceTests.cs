@@ -40,6 +40,24 @@ public class ProductServiceTests
     }
 
     [Fact]
+    public void GetProducts_AllowedIds_FiltersAndKeepsIdOrder()
+    {
+        var result = CreateService().GetProducts(page: 1, pageSize: 10, new HashSet<int> { 9, 2, 5 });
+
+        Assert.Equal(3, result.TotalCount);
+        Assert.Equal([2, 5, 9], result.Items.Select(p => p.Id));
+    }
+
+    [Fact]
+    public void GetProducts_EmptyAllowedIds_ReturnsNoProducts()
+    {
+        var result = CreateService().GetProducts(page: 1, pageSize: 10, new HashSet<int>());
+
+        Assert.Equal(0, result.TotalCount);
+        Assert.Empty(result.Items);
+    }
+
+    [Fact]
     public void GetProducts_PageZero_BecomesOne()
     {
         var result = CreateService().GetProducts(page: 0, pageSize: 10);
