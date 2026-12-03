@@ -11,11 +11,18 @@ var productsFilePath = Path.GetFullPath(Path.Combine(
     builder.Environment.ContentRootPath,
     builder.Configuration["Data:ProductsFilePath"]
         ?? throw new InvalidOperationException("Data:ProductsFilePath yapılandırması eksik.")));
+var testQueriesFilePath = Path.GetFullPath(Path.Combine(
+    builder.Environment.ContentRootPath,
+    builder.Configuration["Data:TestQueriesFilePath"]
+        ?? throw new InvalidOperationException("Data:TestQueriesFilePath yapılandırması eksik.")));
 
 // Ürünler bellekte bir kez yüklenir; bu yüzden tüm servisler Singleton.
 builder.Services.AddSingleton<JsonProductLoader>();
 builder.Services.AddSingleton<IProductRepository>(sp =>
     new InMemoryProductRepository(sp.GetRequiredService<JsonProductLoader>(), productsFilePath));
+builder.Services.AddSingleton<JsonTestQueryLoader>();
+builder.Services.AddSingleton<ITestQueryRepository>(sp => new InMemoryTestQueryRepository(
+    sp.GetRequiredService<JsonTestQueryLoader>(), testQueriesFilePath, sp.GetRequiredService<IProductRepository>()));
 builder.Services.AddSingleton<IProductService, ProductService>();
 builder.Services.AddSingleton<ITextPreprocessor, SearchEngine.Business.Preprocessing.TextPreprocessor>();
 builder.Services.AddSingleton<IZoneIndexService, SearchEngine.Business.Indexing.ZoneIndexService>();
