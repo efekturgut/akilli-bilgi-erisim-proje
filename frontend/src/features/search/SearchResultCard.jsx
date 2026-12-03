@@ -3,8 +3,6 @@ import { Link } from 'react-router-dom'
 import { formatPrice, formatRating } from '../products/formatters.js'
 import ScoreBreakdown from '../ranking/ScoreBreakdown.jsx'
 
-const scoreFormat = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 6 })
-
 export default function SearchResultCard({ item, weights }) {
   const [showScore, setShowScore] = useState(false)
   const scoreId = useId()
@@ -16,7 +14,7 @@ export default function SearchResultCard({ item, weights }) {
         <h2 className="product-card-title">
           <Link to={`/products/${item.productId}`}>{item.title}</Link>
         </h2>
-        <span className="chip search-card-score">Skor {scoreFormat.format(item.score)}</span>
+        <span className="chip search-card-score">Skor {item.score.toFixed(2)}</span>
       </header>
       <p className="product-card-meta">{item.brand} · {item.category}</p>
       <p className="product-card-price">{formatPrice(item.price)}</p>
