@@ -6,7 +6,7 @@ export const ZONE_LABELS = Object.freeze({
 })
 
 const ZONES = Object.keys(ZONE_LABELS)
-const DEFAULT_WEIGHTS = { title: 0.4, brand: 0.3, description: 0.2, review: 0.1 }
+export const DEFAULT_WEIGHTS = Object.freeze({ title: 0.4, brand: 0.3, description: 0.2, review: 0.1 })
 const TOLERANCE = 0.001
 
 export function sumWeights(weights) {
