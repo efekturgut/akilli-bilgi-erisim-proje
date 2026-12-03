@@ -7,5 +7,8 @@ namespace SearchEngine.Core.Interfaces;
 public interface IProductService
 {
     PagedResult<Product> GetProducts(int page, int pageSize);
+
+    /// <summary>Yalnızca <paramref name="allowedIds"/> içindeki ürünleri sayfalar; null ise tüm ürünler.</summary>
+    PagedResult<Product> GetProducts(int page, int pageSize, IReadOnlySet<int>? allowedIds);
     Product? GetById(int id);
 }
