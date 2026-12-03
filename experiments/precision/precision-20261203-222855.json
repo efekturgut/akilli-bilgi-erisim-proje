@@ -1,0 +1,5247 @@
+{
+  "runAt": "2026-12-03T22:28:55.2042576+03:00",
+  "queryCount": 18,
+  "productCount": 1060,
+  "results": [
+    {
+      "combination": {
+        "name": "Sadece ba\u015Fl\u0131k",
+        "description": "Yaln\u0131zca ba\u015Fl\u0131k b\u00F6lgesi dikkate al\u0131n\u0131r",
+        "weights": {
+          "title": 1,
+          "brand": 0,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.8333333333333334,
+      "meanPrecisionAt10": 0.7666666666666666,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            4,
+            6,
+            73,
+            91,
+            95,
+            200,
+            212,
+            471,
+            585,
+            755
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.8,
+          "retrievedAt10": [
+            4,
+            6,
+            963,
+            18,
+            36,
+            189,
+            195,
+            2,
+            176,
+            921
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            922,
+            988,
+            981,
+            978,
+            979,
+            990
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.4,
+          "retrievedAt10": [
+            4,
+            6,
+            97,
+            106,
+            220,
+            221,
+            996,
+            18,
+            36,
+            189
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            501,
+            522,
+            585,
+            607,
+            654,
+            657,
+            666,
+            681,
+            687,
+            584
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            465,
+            466,
+            471,
+            479,
+            537,
+            538,
+            563,
+            566,
+            462,
+            484
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            859,
+            359,
+            423,
+            348,
+            407,
+            867
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            916,
+            911,
+            1004,
+            940,
+            941,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            584,
+            579,
+            73,
+            91,
+            95,
+            200,
+            212,
+            471,
+            585,
+            654
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Ba\u015Fl\u0131k\u002BMarka",
+        "description": "Ba\u015Fl\u0131k ve marka e\u015Fit a\u011F\u0131rl\u0131kta, di\u011Ferleri yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.5,
+          "brand": 0.5,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.8222222222222222,
+      "meanPrecisionAt10": 0.7666666666666666,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 1,
+          "precisionAt10": 0.7,
+          "retrievedAt10": [
+            73,
+            91,
+            95,
+            200,
+            212,
+            471,
+            585,
+            755,
+            57,
+            58
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.8,
+          "retrievedAt10": [
+            4,
+            6,
+            963,
+            18,
+            36,
+            189,
+            195,
+            2,
+            176,
+            921
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 0,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            73,
+            91,
+            95,
+            200,
+            212,
+            471,
+            585,
+            755,
+            977,
+            984
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            97,
+            106,
+            220,
+            221,
+            217,
+            229,
+            230,
+            237,
+            105,
+            109
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            501,
+            522,
+            585,
+            607,
+            654,
+            657,
+            666,
+            681,
+            687,
+            584
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            465,
+            466,
+            471,
+            479,
+            537,
+            538,
+            563,
+            566,
+            462,
+            484
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            859,
+            359,
+            423,
+            348,
+            407,
+            867
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            916,
+            911,
+            1004,
+            940,
+            941,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            584,
+            579,
+            73,
+            91,
+            95,
+            200,
+            212,
+            471,
+            585,
+            755
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Varsay\u0131lan",
+        "description": "Projenin varsay\u0131lan a\u011F\u0131rl\u0131klar\u0131",
+        "weights": {
+          "title": 0.4,
+          "brand": 0.3,
+          "description": 0.2,
+          "review": 0.1
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.711111111111111,
+      "meanPrecisionAt10": 0.6944444444444444,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            929,
+            926,
+            925,
+            928,
+            585,
+            58,
+            94,
+            197,
+            204,
+            196
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            963,
+            921,
+            965,
+            970,
+            960,
+            966,
+            967
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            962,
+            972,
+            921,
+            965,
+            970,
+            960,
+            966,
+            948,
+            959,
+            968
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1022,
+            1023,
+            940,
+            941,
+            98,
+            111,
+            101,
+            225,
+            223,
+            97
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            750,
+            691,
+            749,
+            690,
+            694,
+            700,
+            698,
+            696,
+            695,
+            751
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            501,
+            522,
+            489,
+            494,
+            495,
+            547,
+            551,
+            552,
+            521,
+            524
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            471,
+            479,
+            452,
+            472,
+            480,
+            518,
+            525,
+            464,
+            570,
+            482
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322,
+            1003
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            348,
+            419,
+            350,
+            425,
+            442,
+            398,
+            443,
+            396,
+            357,
+            370
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            912,
+            1051
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            399,
+            400,
+            394,
+            395,
+            402,
+            396,
+            330,
+            328,
+            333,
+            340
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            453,
+            458,
+            509,
+            459,
+            510,
+            514,
+            513,
+            457,
+            455,
+            512
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            584,
+            579,
+            926,
+            925,
+            585,
+            58,
+            94,
+            197,
+            204,
+            196
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorumsuz",
+        "description": "Yorum b\u00F6lgesi yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.45,
+          "brand": 0.35,
+          "description": 0.2,
+          "review": 0
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.7111111111111111,
+      "meanPrecisionAt10": 0.6888888888888888,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            925,
+            929,
+            926,
+            928,
+            73,
+            91,
+            95,
+            200,
+            212,
+            471
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            963,
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            967,
+            948,
+            959
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1022,
+            1023,
+            940,
+            941,
+            97,
+            106,
+            220,
+            221,
+            217,
+            229
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            501,
+            522,
+            489,
+            494,
+            495,
+            547,
+            551,
+            552,
+            521,
+            524
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            465,
+            466,
+            471,
+            479,
+            537,
+            538,
+            563,
+            566,
+            484,
+            473
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322,
+            1003
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            912,
+            1051
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579,
+            925,
+            926,
+            73,
+            91,
+            95,
+            200,
+            212,
+            471
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Marka a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Marka b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.6,
+          "description": 0.1,
+          "review": 0.1
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.711111111111111,
+      "meanPrecisionAt10": 0.6555555555555556,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            929,
+            926,
+            585,
+            58,
+            94,
+            197,
+            204,
+            925,
+            196,
+            1027
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            6,
+            963,
+            189,
+            921,
+            965,
+            970,
+            5
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            962,
+            972,
+            921,
+            965,
+            970,
+            960,
+            966,
+            948,
+            959,
+            968
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            926,
+            585,
+            58,
+            94,
+            197,
+            204,
+            925,
+            196,
+            1027,
+            81
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            98,
+            1022,
+            1023,
+            111,
+            101,
+            940,
+            941,
+            225,
+            223,
+            97
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            750,
+            691,
+            749,
+            690,
+            694,
+            700,
+            698,
+            696,
+            695,
+            751
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            501,
+            522,
+            489,
+            494,
+            495,
+            547,
+            551,
+            552,
+            521,
+            524
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            471,
+            479,
+            452,
+            472,
+            480,
+            518,
+            525,
+            464,
+            570,
+            482
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322,
+            1003
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            348,
+            419,
+            350,
+            425,
+            442,
+            398,
+            443,
+            396,
+            357,
+            370
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            912,
+            1051
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            399,
+            400,
+            394,
+            395,
+            402,
+            396,
+            330,
+            328,
+            333,
+            340
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            453,
+            458,
+            509,
+            459,
+            510,
+            514,
+            513,
+            457,
+            455,
+            512
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            584,
+            579,
+            926,
+            585,
+            58,
+            94,
+            197,
+            204,
+            925,
+            196
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Sadece ba\u015Fl\u0131k",
+        "description": "Yaln\u0131zca ba\u015Fl\u0131k b\u00F6lgesi dikkate al\u0131n\u0131r",
+        "weights": {
+          "title": 1,
+          "brand": 0,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.6888888888888889,
+      "meanPrecisionAt10": 0.6277777777777778,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.8,
+          "retrievedAt10": [
+            4,
+            6,
+            963,
+            18,
+            36,
+            189,
+            195,
+            2,
+            176,
+            921
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            922,
+            988,
+            981,
+            978,
+            979,
+            990
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            859,
+            359,
+            423,
+            348,
+            407,
+            867
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            916,
+            911,
+            1004,
+            940,
+            941,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Ba\u015Fl\u0131k\u002BMarka",
+        "description": "Ba\u015Fl\u0131k ve marka e\u015Fit a\u011F\u0131rl\u0131kta, di\u011Ferleri yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.5,
+          "brand": 0.5,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.6888888888888889,
+      "meanPrecisionAt10": 0.6277777777777778,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.8,
+          "retrievedAt10": [
+            4,
+            6,
+            963,
+            18,
+            36,
+            189,
+            195,
+            2,
+            176,
+            921
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            922,
+            988,
+            981,
+            978,
+            979,
+            990
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            859,
+            359,
+            423,
+            348,
+            407,
+            867
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            916,
+            911,
+            1004,
+            940,
+            941,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "E\u015Fit",
+        "description": "T\u00FCm b\u00F6lgeler e\u015Fit a\u011F\u0131rl\u0131kta",
+        "weights": {
+          "title": 0.25,
+          "brand": 0.25,
+          "description": 0.25,
+          "review": 0.25
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.6666666666666666,
+      "meanPrecisionAt10": 0.6055555555555555,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            929,
+            926,
+            585,
+            977,
+            58,
+            94,
+            197,
+            204,
+            925,
+            196
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            6,
+            951,
+            963,
+            189,
+            919,
+            1003,
+            921
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            962,
+            972,
+            921,
+            965,
+            970,
+            960,
+            966,
+            948,
+            959,
+            968
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            926,
+            978,
+            979,
+            990
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            98,
+            1022,
+            1023,
+            111,
+            101,
+            940,
+            941,
+            225,
+            223,
+            97
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 0.7,
+          "retrievedAt10": [
+            750,
+            691,
+            749,
+            690,
+            694,
+            324,
+            700,
+            931,
+            452,
+            698
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            501,
+            522,
+            489,
+            494,
+            495,
+            547,
+            551,
+            552,
+            521,
+            524
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            471,
+            479,
+            452,
+            472,
+            480,
+            518,
+            525,
+            464,
+            570,
+            482
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            324,
+            1003,
+            1058,
+            319,
+            327,
+            321,
+            320,
+            325,
+            914,
+            915
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            348,
+            419,
+            350,
+            425,
+            442,
+            398,
+            443,
+            396,
+            357,
+            370
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            1051,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            399,
+            400,
+            394,
+            395,
+            402,
+            396,
+            330,
+            328,
+            333,
+            340
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            453,
+            458,
+            509,
+            459,
+            510,
+            514,
+            513,
+            457,
+            455,
+            512
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            926,
+            585,
+            977,
+            58,
+            584,
+            94,
+            197,
+            204,
+            925,
+            196
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            406,
+            352,
+            407,
+            335,
+            336,
+            401,
+            344,
+            353,
+            381
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Marka a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Marka b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.6,
+          "description": 0.1,
+          "review": 0.1
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.6444444444444444,
+      "meanPrecisionAt10": 0.5888888888888888,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            6,
+            963,
+            189,
+            921,
+            965,
+            970,
+            5
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322,
+            1003
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            912,
+            1051
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Varsay\u0131lan",
+        "description": "Projenin varsay\u0131lan a\u011F\u0131rl\u0131klar\u0131",
+        "weights": {
+          "title": 0.4,
+          "brand": 0.3,
+          "description": 0.2,
+          "review": 0.1
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.6333333333333333,
+      "meanPrecisionAt10": 0.5722222222222222,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            963,
+            921,
+            965,
+            970,
+            960,
+            966,
+            967
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322,
+            1003
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            912,
+            1051
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorumsuz",
+        "description": "Yorum b\u00F6lgesi yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.45,
+          "brand": 0.35,
+          "description": 0.2,
+          "review": 0
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.6333333333333333,
+      "meanPrecisionAt10": 0.5722222222222222,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            963,
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            967,
+            948,
+            959
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 1,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            324,
+            319,
+            327,
+            321,
+            320,
+            325,
+            323,
+            326,
+            322,
+            1003
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            912,
+            1051
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811,
+            815
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "A\u00E7\u0131klama a\u011F\u0131rl\u0131kl\u0131",
+        "description": "A\u00E7\u0131klama b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.1,
+          "description": 0.6,
+          "review": 0.1
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.5555555555555557,
+      "meanPrecisionAt10": 0.5444444444444444,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            963,
+            921,
+            965,
+            970,
+            960,
+            966,
+            967
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 0,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            1003,
+            1058,
+            914,
+            915,
+            1008,
+            324,
+            319,
+            327,
+            321,
+            320
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            1051,
+            916,
+            911,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.9,
+          "retrievedAt10": [
+            894,
+            814,
+            799,
+            801,
+            808,
+            809,
+            800,
+            810,
+            817,
+            811
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "E\u015Fit",
+        "description": "T\u00FCm b\u00F6lgeler e\u015Fit a\u011F\u0131rl\u0131kta",
+        "weights": {
+          "title": 0.25,
+          "brand": 0.25,
+          "description": 0.25,
+          "review": 0.25
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.5777777777777778,
+      "meanPrecisionAt10": 0.5277777777777778,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            6,
+            951,
+            963,
+            189,
+            919,
+            1003,
+            921
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            324,
+            1003,
+            1058,
+            319,
+            327,
+            321,
+            320,
+            325,
+            914,
+            915
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            1051,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.3,
+          "retrievedAt10": [
+            357,
+            406,
+            352,
+            814,
+            407,
+            799,
+            335,
+            336,
+            401,
+            801
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorum a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Kullan\u0131c\u0131 yorumlar\u0131 \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.1,
+          "brand": 0.1,
+          "description": 0.1,
+          "review": 0.7
+        }
+      },
+      "mode": "Boolean",
+      "meanPrecisionAt5": 0.5666666666666668,
+      "meanPrecisionAt10": 0.5222222222222221,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.4,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            6,
+            951,
+            189,
+            919,
+            1003,
+            5,
+            13
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            921,
+            965,
+            970,
+            960,
+            962,
+            966,
+            948,
+            959,
+            968,
+            961
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            700,
+            750,
+            691,
+            749,
+            698,
+            696,
+            695,
+            751,
+            690,
+            694
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": []
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            324,
+            1003,
+            1058,
+            319,
+            327,
+            321,
+            320,
+            325,
+            914,
+            915
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            370,
+            406,
+            421,
+            359,
+            423,
+            348,
+            407,
+            335,
+            327
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            1051,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            330,
+            328,
+            333,
+            340,
+            393,
+            335,
+            336,
+            401,
+            331,
+            399
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            510,
+            514,
+            513,
+            453,
+            457,
+            458,
+            509,
+            455,
+            512,
+            459
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            584,
+            579
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            406,
+            352,
+            407,
+            335,
+            336,
+            401,
+            344,
+            353,
+            381
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorum a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Kullan\u0131c\u0131 yorumlar\u0131 \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.1,
+          "brand": 0.1,
+          "description": 0.1,
+          "review": 0.7
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.5888888888888889,
+      "meanPrecisionAt10": 0.44999999999999996,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            929,
+            926,
+            585,
+            977,
+            58,
+            94,
+            197,
+            204,
+            196,
+            1027
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.4,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            6,
+            951,
+            189,
+            919,
+            1003,
+            5,
+            13
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 0.4,
+          "precisionAt10": 0.2,
+          "retrievedAt10": [
+            962,
+            972,
+            971,
+            979,
+            999,
+            994,
+            6,
+            951,
+            189,
+            919
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.1,
+          "retrievedAt10": [
+            977,
+            926,
+            585,
+            58,
+            921,
+            965,
+            970,
+            94,
+            197,
+            204
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 1,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            98,
+            111,
+            101,
+            225,
+            223,
+            18,
+            195,
+            13,
+            23,
+            11
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            750,
+            691,
+            749,
+            690,
+            694,
+            763,
+            793,
+            707,
+            731,
+            732
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            501,
+            522,
+            489,
+            494,
+            495,
+            547,
+            551,
+            552,
+            521,
+            524
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            479,
+            566,
+            462,
+            484,
+            541,
+            452,
+            532,
+            533,
+            540,
+            573
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            471,
+            479,
+            452,
+            472,
+            480,
+            518,
+            525,
+            464,
+            570,
+            482
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 0.6,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            324,
+            1003,
+            1058,
+            319,
+            327,
+            321,
+            320,
+            325,
+            914,
+            915
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956,
+            957
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            348,
+            419,
+            350,
+            425,
+            442,
+            398,
+            443,
+            396,
+            349,
+            384
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            916,
+            911,
+            1051,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 1,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            399,
+            400,
+            394,
+            395,
+            402,
+            396,
+            383,
+            421,
+            423,
+            432
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.4,
+          "retrievedAt10": [
+            453,
+            458,
+            509,
+            459,
+            465,
+            466,
+            471,
+            538,
+            473,
+            541
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0.2,
+          "precisionAt10": 0.1,
+          "retrievedAt10": [
+            926,
+            585,
+            977,
+            58,
+            94,
+            197,
+            204,
+            196,
+            1027,
+            81
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            357,
+            406,
+            352,
+            407,
+            335,
+            336,
+            401,
+            344,
+            353,
+            381
+          ]
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "A\u00E7\u0131klama a\u011F\u0131rl\u0131kl\u0131",
+        "description": "A\u00E7\u0131klama b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.1,
+          "description": 0.6,
+          "review": 0.1
+        }
+      },
+      "mode": "Proportional",
+      "meanPrecisionAt5": 0.36666666666666664,
+      "meanPrecisionAt10": 0.39444444444444443,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "relevantCount": 72,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            929,
+            926,
+            977,
+            925,
+            928,
+            984,
+            976,
+            987,
+            922,
+            950
+          ]
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "relevantCount": 66,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            962,
+            971,
+            972,
+            963,
+            921,
+            965,
+            970,
+            960,
+            966,
+            967
+          ]
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            962,
+            972,
+            921,
+            965,
+            970,
+            960,
+            966,
+            948,
+            959,
+            968
+          ]
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "relevantCount": 11,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            977,
+            984,
+            976,
+            987,
+            988,
+            981,
+            978,
+            979,
+            990,
+            983
+          ]
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "relevantCount": 51,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            1022,
+            1023,
+            940,
+            941,
+            996,
+            992,
+            998,
+            997,
+            991,
+            995
+          ]
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "relevantCount": 15,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            324,
+            931,
+            452,
+            319,
+            327,
+            321,
+            1028,
+            932,
+            320,
+            325
+          ]
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "relevantCount": 80,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            501,
+            522,
+            489,
+            494,
+            495,
+            547,
+            551,
+            552,
+            521,
+            524
+          ]
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "relevantCount": 97,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            1044,
+            947,
+            946,
+            522,
+            1015,
+            1054,
+            494,
+            1030,
+            1011,
+            521
+          ]
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "relevantCount": 71,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            471,
+            479,
+            452,
+            472,
+            480,
+            518,
+            525,
+            464,
+            570,
+            482
+          ]
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "relevantCount": 18,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            406,
+            351,
+            381,
+            434,
+            354,
+            800,
+            341,
+            387,
+            377,
+            798
+          ]
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "relevantCount": 9,
+          "precisionAt5": 0,
+          "precisionAt10": 0.5,
+          "retrievedAt10": [
+            1003,
+            1058,
+            914,
+            915,
+            1008,
+            324,
+            319,
+            327,
+            321,
+            320
+          ]
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "relevantCount": 6,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1011,
+            1021,
+            901,
+            1010,
+            899,
+            900,
+            898,
+            494,
+            495,
+            956
+          ]
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "relevantCount": 6,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            348,
+            419,
+            350,
+            425,
+            442,
+            398,
+            443,
+            396,
+            357,
+            370
+          ]
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "relevantCount": 6,
+          "precisionAt5": 0.8,
+          "precisionAt10": 0.6,
+          "retrievedAt10": [
+            1004,
+            940,
+            941,
+            1051,
+            916,
+            911,
+            912
+          ]
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "relevantCount": 27,
+          "precisionAt5": 0,
+          "precisionAt10": 0.4,
+          "retrievedAt10": [
+            916,
+            1005,
+            913,
+            943,
+            953,
+            1043,
+            399,
+            400,
+            394,
+            395
+          ]
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "relevantCount": 15,
+          "precisionAt5": 1,
+          "precisionAt10": 1,
+          "retrievedAt10": [
+            453,
+            458,
+            509,
+            459,
+            510,
+            514,
+            513,
+            457,
+            455,
+            512
+          ]
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "relevantCount": 9,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            926,
+            977,
+            925,
+            984,
+            976,
+            987,
+            922,
+            950,
+            988,
+            980
+          ]
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "relevantCount": 27,
+          "precisionAt5": 0,
+          "precisionAt10": 0,
+          "retrievedAt10": [
+            894,
+            357,
+            406,
+            963,
+            996,
+            352,
+            407,
+            950,
+            992,
+            335
+          ]
+        }
+      ]
+    }
+  ]
+}
