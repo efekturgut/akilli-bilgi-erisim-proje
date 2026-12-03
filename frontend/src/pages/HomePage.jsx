@@ -1,4 +1,7 @@
 import { useEffect, useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import SearchBar from '../features/search/SearchBar.jsx'
+import { defaultSearchState, searchStateToParams } from '../features/search/searchParams.js'
 import { getJson } from '../services/apiClient.js'
 
 const statusMessages = {
@@ -8,6 +11,7 @@ const statusMessages = {
 }
 
 export default function HomePage() {
+  const navigate = useNavigate()
   const [status, setStatus] = useState('loading')
   const [attempt, setAttempt] = useState(0)
 
@@ -36,9 +40,15 @@ export default function HomePage() {
     setAttempt((previous) => previous + 1)
   }
 
+  function submitSearch(q) {
+    const params = searchStateToParams({ ...defaultSearchState(), q })
+    navigate(`/search?${params}`)
+  }
+
   return (
     <div className="home">
       <h1>Ürün Arama Motoru</h1>
+      <SearchBar onSearch={submitSearch} size="large" />
       <section className="connection" aria-labelledby="connection-title">
         <h2 id="connection-title">API durumu</h2>
         <p className="connection-status" data-state={status} role="status">

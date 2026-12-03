@@ -1,0 +1,187 @@
+import { useEffect, useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import FilterPanel from '../features/filtering/FilterPanel.jsx'
+import { emptyFilters, isEmptyFilters } from '../features/filtering/filterQuery.js'
+import { getFilterOptions } from '../features/filtering/filtersApi.js'
+import TokenList from '../features/preprocessing/TokenList.jsx'
+import WeightPanel from '../features/ranking/WeightPanel.jsx'
+import { DEFAULT_WEIGHTS, isValidWeights } from '../features/ranking/weights.js'
+import ActiveFilters from '../features/search/ActiveFilters.jsx'
+import NoResults from '../features/search/NoResults.jsx'
+import SearchBar from '../features/search/SearchBar.jsx'
+import SearchResultCard from '../features/search/SearchResultCard.jsx'
+import { searchProducts } from '../features/search/searchApi.js'
+import { paramsToSearchState, searchStateToParams } from '../features/search/searchParams.js'
+
+const numberFormat = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 3 })
+
+function RankingSettings({ mode, weights, onApply }) {
+  const [draftMode, setDraftMode] = useState(mode)
+  const [draftWeights, setDraftWeights] = useState(weights)
+  const valid = isValidWeights(draftWeights)
+
+  function handleSubmit(event) {
+    event.preventDefault()
+    if (valid) onApply({ mode: draftMode, weights: draftWeights })
+  }
+
+  return (
+    <form className="preprocess-form ranking-form" onSubmit={handleSubmit}>
+      <div className="ranking-controls search-mode-control">
+        <label>
+          Eşleşme modu
+          <select value={draftMode} onChange={(event) => setDraftMode(event.target.value)}>
+            <option value="proportional">Proportional</option>
+            <option value="boolean">Boolean</option>
+          </select>
+        </label>
+      </div>
+      <WeightPanel weights={draftWeights} onChange={setDraftWeights} defaultWeights={DEFAULT_WEIGHTS} />
+      <button type="submit" disabled={!valid}>Sıralamayı uygula</button>
+    </form>
+  )
+}
+
+function SearchResults({ data, state, updateSearch }) {
+  if (data.totalMatches === 0) {
+    return (
+      <NoResults
+        query={data.query}
+        onClearFilters={isEmptyFilters(state.filters) ? undefined : () => updateSearch({ filters: emptyFilters })}
+        onUseProportional={state.mode === 'boolean' ? () => updateSearch({ mode: 'proportional' }) : undefined}
+        onShortenQuery={data.terms.length > 1 ? () => updateSearch({ q: data.terms.slice(0, -1).join(' ') }) : undefined}
+      />
+    )
+  }
+
+  return (
+    <>
+      {data.items.length === 0 ? (
+        <p>Bu sayfada ürün yok.</p>
+      ) : (
+        <div className="search-result-list">
+          {data.items.map((item) => (
+            <SearchResultCard key={item.productId} item={item} weights={data.weights} />
+          ))}
+        </div>
+      )}
+      <nav className="pagination search-pagination" aria-label="Sayfalama">
+        <button
+          type="button"
+          disabled={data.page <= 1}
+          onClick={() => updateSearch({ page: Math.min(data.page - 1, data.totalPages) })}
+        >
+          ‹ Önceki
+        </button>
+        <span>Sayfa {data.page} / {data.totalPages}</span>
+        <button
+          type="button"
+          disabled={data.page >= data.totalPages}
+          onClick={() => updateSearch({ page: data.page + 1 })}
+        >
+          Sonraki ›
+        </button>
+      </nav>
+    </>
+  )
+}
+
+export default function SearchPage() {
+  const [searchParams, setSearchParams] = useSearchParams()
+  const state = useMemo(() => paramsToSearchState(searchParams), [searchParams])
+  const hasQuery = state.q.trim().length > 0
+  const [filterOptions, setFilterOptions] = useState(null)
+  const [filterError, setFilterError] = useState(false)
+  const [searchResponse, setSearchResponse] = useState(null)
+  const [reloadKey, setReloadKey] = useState(0)
+
+  useEffect(() => {
+    const controller = new AbortController()
+    const { signal } = controller
+    getFilterOptions({ signal })
+      .then((options) => {
+        if (!signal.aborted) setFilterOptions(options)
+      })
+      .catch(() => {
+        if (!signal.aborted) setFilterError(true)
+      })
+    return () => controller.abort()
+  }, [])
+
+  useEffect(() => {
+    if (!state.q.trim()) return
+
+    const controller = new AbortController()
+    const { signal } = controller
+    searchProducts(state, { signal })
+      .then((data) => {
+        if (!signal.aborted) setSearchResponse({ state, reloadKey, data })
+      })
+      .catch((error) => {
+        if (!signal.aborted) setSearchResponse({ state, reloadKey, error })
+      })
+    return () => controller.abort()
+  }, [state, reloadKey])
+
+  // Yeni bir URL'ye geçildiğinde eski isteğin sonucu gösterilmez.
+  const response = searchResponse?.state === state && searchResponse.reloadKey === reloadKey ? searchResponse : null
+  const error = response?.error
+  const data = response?.data
+  const settingsKey = `${state.mode}:${Object.values(state.weights).join(',')}`
+
+  function updateSearch(changes) {
+    setSearchParams(searchStateToParams({ ...state, page: 1, ...changes }))
+  }
+
+  return (
+    <div className="search-page">
+      <h1>Arama</h1>
+      <SearchBar initialQuery={state.q} onSearch={(q) => updateSearch({ q })} size="compact" />
+
+      <div className="products-layout search-layout">
+        <aside className="panel filter-sidebar" aria-label="Filtreler">
+          {filterError && <p className="filter-error" role="alert">Filtre seçenekleri yüklenemedi.</p>}
+          {!filterError && !filterOptions && <p role="status">Filtreler yükleniyor…</p>}
+          {filterOptions && (
+            <FilterPanel
+              options={filterOptions}
+              value={state.filters}
+              applyMode="instant"
+              onApply={(filters) => updateSearch({ filters })}
+              onClear={() => updateSearch({ filters: emptyFilters })}
+            />
+          )}
+        </aside>
+
+        <section aria-label="Arama sonuçları">
+          <details className="panel search-settings">
+            <summary>Sıralama ayarları</summary>
+            <RankingSettings key={settingsKey} mode={state.mode} weights={state.weights} onApply={updateSearch} />
+          </details>
+
+          {hasQuery && data && (
+            <div className="result-count search-summary">
+              <span>
+                {numberFormat.format(data.totalMatches)} sonuç · {numberFormat.format(data.candidateCount)} aday · terimler:
+              </span>
+              <TokenList tokens={data.terms} />
+              <span>· {numberFormat.format(data.elapsedMilliseconds)} ms</span>
+            </div>
+          )}
+          <ActiveFilters filters={state.filters} onChange={(filters) => updateSearch({ filters })} />
+          {!hasQuery && <p>Aramak için bir ürün, marka veya model yazın.</p>}
+          {hasQuery && !response && <p role="status">Yükleniyor…</p>}
+          {hasQuery && error && (
+            <div className="error-box" role="alert">
+              <p>{(error.status === 400 && error.detail) || error.message || 'Arama sonuçları yüklenemedi.'}</p>
+              {error.status !== 400 && (
+                <button type="button" onClick={() => setReloadKey((key) => key + 1)}>Tekrar dene</button>
+              )}
+            </div>
+          )}
+          {hasQuery && data && <SearchResults data={data} state={state} updateSearch={updateSearch} />}
+        </section>
+      </div>
+    </div>
+  )
+}

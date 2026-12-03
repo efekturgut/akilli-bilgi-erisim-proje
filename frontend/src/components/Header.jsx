@@ -9,6 +9,9 @@ export default function Header() {
           Ürün Arama Motoru
         </Link>
         <nav aria-label="Ana gezinme">
+          <NavLink to="/search" className="nav-link">
+            Arama
+          </NavLink>
           <NavLink to="/products" className="nav-link">
             Ürünler
           </NavLink>
