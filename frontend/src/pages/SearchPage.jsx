@@ -6,6 +6,7 @@ import { getFilterOptions } from '../features/filtering/filtersApi.js'
 import TokenList from '../features/preprocessing/TokenList.jsx'
 import WeightPanel from '../features/ranking/WeightPanel.jsx'
 import { DEFAULT_WEIGHTS, isValidWeights } from '../features/ranking/weights.js'
+import ActiveFilters from '../features/search/ActiveFilters.jsx'
 import NoResults from '../features/search/NoResults.jsx'
 import SearchBar from '../features/search/SearchBar.jsx'
 import SearchResultCard from '../features/search/SearchResultCard.jsx'
@@ -42,53 +43,45 @@ function RankingSettings({ mode, weights, onApply }) {
 }
 
 function SearchResults({ data, state, updateSearch }) {
+  if (data.totalMatches === 0) {
+    return (
+      <NoResults
+        query={data.query}
+        onClearFilters={isEmptyFilters(state.filters) ? undefined : () => updateSearch({ filters: emptyFilters })}
+        onUseProportional={state.mode === 'boolean' ? () => updateSearch({ mode: 'proportional' }) : undefined}
+        onShortenQuery={data.terms.length > 1 ? () => updateSearch({ q: data.terms.slice(0, -1).join(' ') }) : undefined}
+      />
+    )
+  }
+
   return (
     <>
-      <div className="result-count search-summary">
-        <span>
-          {numberFormat.format(data.totalMatches)} sonuç · {numberFormat.format(data.candidateCount)} aday · terimler:
-        </span>
-        <TokenList tokens={data.terms} />
-        <span>· {numberFormat.format(data.elapsedMilliseconds)} ms</span>
-      </div>
-
-      {data.totalMatches === 0 ? (
-        <NoResults
-          query={data.query}
-          onClearFilters={isEmptyFilters(state.filters) ? undefined : () => updateSearch({ filters: emptyFilters })}
-          onUseProportional={state.mode === 'boolean' ? () => updateSearch({ mode: 'proportional' }) : undefined}
-          onShortenQuery={data.terms.length > 1 ? () => updateSearch({ q: data.terms.slice(0, -1).join(' ') }) : undefined}
-        />
+      {data.items.length === 0 ? (
+        <p>Bu sayfada ürün yok.</p>
       ) : (
-        <>
-          {data.items.length === 0 ? (
-            <p>Bu sayfada ürün yok.</p>
-          ) : (
-            <div className="search-result-list">
-              {data.items.map((item) => (
-                <SearchResultCard key={item.productId} item={item} weights={data.weights} />
-              ))}
-            </div>
-          )}
-          <nav className="pagination search-pagination" aria-label="Sayfalama">
-            <button
-              type="button"
-              disabled={data.page <= 1}
-              onClick={() => updateSearch({ page: Math.min(data.page - 1, data.totalPages) })}
-            >
-              ‹ Önceki
-            </button>
-            <span>Sayfa {data.page} / {data.totalPages}</span>
-            <button
-              type="button"
-              disabled={data.page >= data.totalPages}
-              onClick={() => updateSearch({ page: data.page + 1 })}
-            >
-              Sonraki ›
-            </button>
-          </nav>
-        </>
+        <div className="search-result-list">
+          {data.items.map((item) => (
+            <SearchResultCard key={item.productId} item={item} weights={data.weights} />
+          ))}
+        </div>
       )}
+      <nav className="pagination search-pagination" aria-label="Sayfalama">
+        <button
+          type="button"
+          disabled={data.page <= 1}
+          onClick={() => updateSearch({ page: Math.min(data.page - 1, data.totalPages) })}
+        >
+          ‹ Önceki
+        </button>
+        <span>Sayfa {data.page} / {data.totalPages}</span>
+        <button
+          type="button"
+          disabled={data.page >= data.totalPages}
+          onClick={() => updateSearch({ page: data.page + 1 })}
+        >
+          Sonraki ›
+        </button>
+      </nav>
     </>
   )
 }
@@ -133,6 +126,7 @@ export default function SearchPage() {
   // Yeni bir URL'ye geçildiğinde eski isteğin sonucu gösterilmez.
   const response = searchResponse?.state === state && searchResponse.reloadKey === reloadKey ? searchResponse : null
   const error = response?.error
+  const data = response?.data
   const settingsKey = `${state.mode}:${Object.values(state.weights).join(',')}`
 
   function updateSearch(changes) {
@@ -152,6 +146,7 @@ export default function SearchPage() {
             <FilterPanel
               options={filterOptions}
               value={state.filters}
+              applyMode="instant"
               onApply={(filters) => updateSearch({ filters })}
               onClear={() => updateSearch({ filters: emptyFilters })}
             />
@@ -164,6 +159,16 @@ export default function SearchPage() {
             <RankingSettings key={settingsKey} mode={state.mode} weights={state.weights} onApply={updateSearch} />
           </details>
 
+          {hasQuery && data && (
+            <div className="result-count search-summary">
+              <span>
+                {numberFormat.format(data.totalMatches)} sonuç · {numberFormat.format(data.candidateCount)} aday · terimler:
+              </span>
+              <TokenList tokens={data.terms} />
+              <span>· {numberFormat.format(data.elapsedMilliseconds)} ms</span>
+            </div>
+          )}
+          <ActiveFilters filters={state.filters} onChange={(filters) => updateSearch({ filters })} />
           {!hasQuery && <p>Aramak için bir ürün, marka veya model yazın.</p>}
           {hasQuery && !response && <p role="status">Yükleniyor…</p>}
           {hasQuery && error && (
@@ -174,7 +179,7 @@ export default function SearchPage() {
               )}
             </div>
           )}
-          {hasQuery && response?.data && <SearchResults data={response.data} state={state} updateSearch={updateSearch} />}
+          {hasQuery && data && <SearchResults data={data} state={state} updateSearch={updateSearch} />}
         </section>
       </div>
     </div>
