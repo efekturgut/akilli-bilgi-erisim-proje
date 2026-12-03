@@ -774,6 +774,23 @@ button:disabled {
   overflow-wrap: anywhere;
 }
 
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.active-filters .chip {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.active-filters .link-button {
+  margin-top: 0;
+}
+
 .search-result-list {
   display: grid;
   gap: 0.75rem;
