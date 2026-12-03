@@ -1,6 +1,6 @@
-import { useEffect, useId, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { formatPrice } from '../products/formatters.js'
-import { emptyFilters } from './filterQuery.js'
+import { emptyFilters, filtersToSearchParams } from './filterQuery.js'
 
 const VISIBLE_BRAND_COUNT = 10
 const RATING_CHOICES = [
@@ -41,16 +41,24 @@ function toggle(list, value) {
   return list.includes(value) ? list.filter((item) => item !== value) : [...list, value]
 }
 
-// Parametrik filtre paneli. Seçimler önce panel içindeki taslakta tutulur,
-// "Filtrele"ye basılınca onApply ile dışarı verilir.
-export default function FilterPanel({ options, value, onApply, onClear }) {
+export default function FilterPanel({ options, value, onApply, onClear, applyMode = 'button' }) {
   const panelId = useId()
   const [draft, setDraft] = useState(() => toDraft(value, options))
   const [brandQuery, setBrandQuery] = useState('')
   const [showAllBrands, setShowAllBrands] = useState(false)
+  const lastInstantApply = useRef(null)
+  const appliesInstantly = applyMode === 'instant'
 
-  // Dışarıdaki filtre değişirse (ör. tarayıcıda geri) taslak da güncellenir.
-  useEffect(() => setDraft(toDraft(value, options)), [value, options])
+  useEffect(() => {
+    const nextDraft = toDraft(value, options)
+    const echoesSelection = lastInstantApply.current === filtersToSearchParams(value).toString()
+    lastInstantApply.current = null
+
+    // Anında uygulanan seçimin dönüşünde henüz gönderilmemiş fiyatları koru.
+    setDraft((current) => echoesSelection
+      ? { ...nextDraft, minPrice: current.minPrice, maxPrice: current.maxPrice }
+      : nextDraft)
+  }, [value, options])
 
   const query = brandQuery.trim().toLocaleLowerCase('tr-TR')
   const matchingBrands = options.brands.filter((brand) =>
@@ -63,12 +71,24 @@ export default function FilterPanel({ options, value, onApply, onClear }) {
         (brand, index) => index < VISIBLE_BRAND_COUNT || draft.brands.includes(brand.value),
       )
 
+  const changeSelection = (changes) => {
+    const nextDraft = { ...draft, ...changes }
+    setDraft(nextDraft)
+    if (appliesInstantly) {
+      const applied = { ...nextDraft, minPrice: value.minPrice, maxPrice: value.maxPrice }
+      lastInstantApply.current = filtersToSearchParams(applied).toString()
+      onApply(applied)
+    }
+  }
+
   const handleSubmit = (event) => {
     event.preventDefault()
+    lastInstantApply.current = null
     onApply(fromDraft(draft))
   }
 
   const handleClear = () => {
+    lastInstantApply.current = null
     setDraft(toDraft(emptyFilters, options))
     setBrandQuery('')
     onClear()
@@ -114,7 +134,7 @@ export default function FilterPanel({ options, value, onApply, onClear }) {
                   type="checkbox"
                   checked={draft.categories.includes(category.value)}
                   onChange={() =>
-                    setDraft({ ...draft, categories: toggle(draft.categories, category.value) })
+                    changeSelection({ categories: toggle(draft.categories, category.value) })
                   }
                 />
                 {category.value} <span className="filter-count">({category.count})</span>
@@ -141,7 +161,7 @@ export default function FilterPanel({ options, value, onApply, onClear }) {
                 <input
                   type="checkbox"
                   checked={draft.brands.includes(brand.value)}
-                  onChange={() => setDraft({ ...draft, brands: toggle(draft.brands, brand.value) })}
+                  onChange={() => changeSelection({ brands: toggle(draft.brands, brand.value) })}
                 />
                 {brand.value} <span className="filter-count">({brand.count})</span>
               </label>
@@ -165,7 +185,7 @@ export default function FilterPanel({ options, value, onApply, onClear }) {
                 type="radio"
                 name={`${panelId}-rating`}
                 checked={draft.minRating === choice.value}
-                onChange={() => setDraft({ ...draft, minRating: choice.value })}
+                onChange={() => changeSelection({ minRating: choice.value })}
               />
               {choice.label}
             </label>
@@ -174,7 +194,7 @@ export default function FilterPanel({ options, value, onApply, onClear }) {
       </fieldset>
 
       <div className="filter-actions">
-        <button type="submit">Filtrele</button>
+        <button type="submit">{appliesInstantly ? 'Uygula' : 'Filtrele'}</button>
         <button type="button" onClick={handleClear}>Filtreleri temizle</button>
       </div>
     </form>
