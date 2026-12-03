@@ -15,6 +15,10 @@ var testQueriesFilePath = Path.GetFullPath(Path.Combine(
     builder.Environment.ContentRootPath,
     builder.Configuration["Data:TestQueriesFilePath"]
         ?? throw new InvalidOperationException("Data:TestQueriesFilePath yapılandırması eksik.")));
+var experimentsDirectory = Path.GetFullPath(Path.Combine(
+    builder.Environment.ContentRootPath,
+    builder.Configuration["Data:ExperimentsDirectory"]
+        ?? throw new InvalidOperationException("Data:ExperimentsDirectory yapılandırması eksik.")));
 
 // Ürünler bellekte bir kez yüklenir; bu yüzden tüm servisler Singleton.
 builder.Services.AddSingleton<JsonProductLoader>();
@@ -30,6 +34,8 @@ builder.Services.AddSingleton<IWeightedZoneScorer, SearchEngine.Business.Ranking
 builder.Services.AddSingleton<IProductFilterService, SearchEngine.Business.Filtering.ProductFilterService>();
 builder.Services.AddSingleton<ISearchService, SearchEngine.Business.Search.SearchService>();
 builder.Services.AddSingleton<IPrecisionEvaluator, SearchEngine.Business.Analytics.PrecisionEvaluator>();
+builder.Services.AddSingleton<IPrecisionExperimentRunner, SearchEngine.Business.Analytics.PrecisionExperimentRunner>();
+builder.Services.AddSingleton<IExperimentResultStore>(_ => new JsonExperimentResultStore(experimentsDirectory));
 builder.Services.AddProblemDetails();
 builder.Services.AddSwaggerGen();
 
