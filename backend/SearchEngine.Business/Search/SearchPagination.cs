@@ -5,7 +5,7 @@ public static class SearchPagination
 {
     public static int NormalizePage(int page) => Math.Max(1, page);
 
-    public static int NormalizePageSize(int size) => size is >= 1 and <= 100 ? size : 20;
+    public static int NormalizePageSize(int size) => size <= 0 ? 20 : Math.Min(size, 100);
 
     public static int TotalPages(int total, int size) =>
         total > 0 ? (total - 1) / NormalizePageSize(size) + 1 : 0;
