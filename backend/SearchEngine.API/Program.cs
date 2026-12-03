@@ -29,6 +29,7 @@ builder.Services.AddSingleton<IZoneIndexService, SearchEngine.Business.Indexing.
 builder.Services.AddSingleton<IWeightedZoneScorer, SearchEngine.Business.Ranking.WeightedZoneScorer>();
 builder.Services.AddSingleton<IProductFilterService, SearchEngine.Business.Filtering.ProductFilterService>();
 builder.Services.AddSingleton<ISearchService, SearchEngine.Business.Search.SearchService>();
+builder.Services.AddSingleton<IPrecisionEvaluator, SearchEngine.Business.Analytics.PrecisionEvaluator>();
 builder.Services.AddProblemDetails();
 builder.Services.AddSwaggerGen();
 
