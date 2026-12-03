@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import { formatPrice } from '../products/formatters.js'
+import { formatCompactPrice } from '../products/formatters.js'
 import { emptyFilters, filtersToSearchParams } from './filterQuery.js'
 
 const VISIBLE_BRAND_COUNT = 10
@@ -48,6 +48,7 @@ export default function FilterPanel({ options, value, onApply, onClear, applyMod
   const [showAllBrands, setShowAllBrands] = useState(false)
   const lastInstantApply = useRef(null)
   const appliesInstantly = applyMode === 'instant'
+  const priceRangeId = `${panelId}-price-range`
 
   useEffect(() => {
     const nextDraft = toDraft(value, options)
@@ -105,7 +106,8 @@ export default function FilterPanel({ options, value, onApply, onClear, applyMod
               type="number"
               min={0}
               inputMode="decimal"
-              placeholder={`En az ${formatPrice(options.minPrice)}`}
+              placeholder="En az"
+              aria-describedby={priceRangeId}
               value={draft.minPrice}
               onChange={(event) => setDraft({ ...draft, minPrice: event.target.value })}
             />
@@ -116,12 +118,16 @@ export default function FilterPanel({ options, value, onApply, onClear, applyMod
               type="number"
               min={0}
               inputMode="decimal"
-              placeholder={`En çok ${formatPrice(options.maxPrice)}`}
+              placeholder="En çok"
+              aria-describedby={priceRangeId}
               value={draft.maxPrice}
               onChange={(event) => setDraft({ ...draft, maxPrice: event.target.value })}
             />
           </label>
         </div>
+        <small id={priceRangeId} className="filter-count">
+          {formatCompactPrice(options.minPrice)} – {formatCompactPrice(options.maxPrice)}
+        </small>
       </fieldset>
 
       <fieldset>
