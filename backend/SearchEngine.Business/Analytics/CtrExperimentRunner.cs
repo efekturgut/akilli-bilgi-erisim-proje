@@ -56,7 +56,7 @@ public sealed class CtrExperimentRunner : ICtrExperimentRunner
         Array.Sort(buildTimes);
 
         var results = new List<CombinationCtr>();
-        var latencies = new Dictionary<(string, ZoneMatchMode), SearchLatencyStats>();
+        var batches = new List<(string Name, ZoneMatchMode Mode, SearchRequest[] Requests, List<double> Samples)>();
         foreach (var combination in WeightCombinations.All)
         foreach (var mode in new[] { ZoneMatchMode.Proportional, ZoneMatchMode.Boolean })
         {
@@ -85,22 +85,27 @@ public sealed class CtrExperimentRunner : ICtrExperimentRunner
                 MeanFirstResultCtr = queryResults.Average(q => q.FirstResultCtr)
             });
 
-            // JIT etkisini azaltmak için tüm sorgular ölçüm öncesi ısıtılır; bu süreler dışarıda tutulur.
-            for (var run = 0; run < _warmupRuns; run++)
-                foreach (var request in requests)
+            batches.Add((combination.Name, mode, requests, new List<double>()));
+        }
+
+        // Ölçüm başlamadan tüm kombinasyon × mod × sorgular ısıtılır.
+        for (var run = 0; run < _warmupRuns; run++)
+            foreach (var batch in batches)
+                foreach (var request in batch.Requests)
                     _search.Search(request);
 
-            var samples = new List<double>();
-            foreach (var request in requests)
-            for (var run = 0; run < _measuredRunsPerQuery; run++)
+        // Dönüşümlü turlar JIT/önbellek etkisini kombinasyonlara dağıtarak sıra etkisini azaltır.
+        for (var run = 0; run < _measuredRunsPerQuery; run++)
+        foreach (var batch in batches)
+            foreach (var request in batch.Requests)
             {
                 var timer = Stopwatch.StartNew();
                 _search.Search(request);
                 timer.Stop();
-                samples.Add(timer.Elapsed.TotalMilliseconds);
+                batch.Samples.Add(timer.Elapsed.TotalMilliseconds);
             }
-            latencies[(combination.Name, mode)] = LatencyStatistics.FromSamples(samples, combination.Name, mode);
-        }
+        var latencies = batches.ToDictionary(batch => (batch.Name, batch.Mode),
+            batch => LatencyStatistics.FromSamples(batch.Samples, batch.Name, batch.Mode));
 
         var ordered = results.OrderByDescending(r => r.MeanEstimatedCtr)
             .ThenByDescending(r => r.MeanFirstResultCtr).ToArray();

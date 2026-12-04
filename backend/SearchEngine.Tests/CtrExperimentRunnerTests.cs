@@ -6,6 +6,7 @@ using SearchEngine.Business.Ranking;
 using SearchEngine.Business.Search;
 using SearchEngine.Core.Common;
 using SearchEngine.Core.Entities;
+using SearchEngine.Core.DTOs;
 using SearchEngine.Core.Interfaces;
 using Xunit;
 
@@ -31,11 +32,20 @@ public class CtrExperimentRunnerTests
             new ProductFilterService(products), products);
         var parameters = ClickModelParameters.Default;
         var model = new PositionBasedClickModel(parameters);
-        var runner = new CtrExperimentRunner(search, queries, products, preprocessor, model, parameters,
+        var recording = new RecordingSearch(search);
+        var runner = new CtrExperimentRunner(recording, queries, products, preprocessor, model, parameters,
             warmupRuns: 1, measuredRunsPerQuery: 2);
         var before = DateTimeOffset.Now;
 
         var result = runner.Run();
+
+        var expectedRound = WeightCombinations.All.SelectMany(c =>
+            new[] { ZoneMatchMode.Proportional, ZoneMatchMode.Boolean }.SelectMany(mode =>
+                queries.GetAll().Select(q => ((ZoneWeights?)c.Weights, mode, q.Query)))).ToArray();
+        // CTR, tüm kombinasyonların ısınması ve iki ölçüm turu aynı sırayı izler.
+        Assert.Equal(4 * expectedRound.Length, recording.Calls.Count);
+        for (var round = 0; round < 4; round++)
+            Assert.Equal(expectedRound, recording.Calls.Skip(round * expectedRound.Length).Take(expectedRound.Length));
 
         Assert.InRange(result.RunAt, before, DateTimeOffset.Now);
         Assert.Equal(parameters, result.Parameters);
@@ -66,6 +76,16 @@ public class CtrExperimentRunnerTests
             r.Mode == ZoneMatchMode.Proportional).Queries[0];
         Assert.Equal(0.71893, query.EstimatedCtr, precision: 5);
         Assert.Equal(0.7, query.FirstResultCtr, precision: 10);
+    }
+
+    private sealed class RecordingSearch(ISearchService inner) : ISearchService
+    {
+        public List<(ZoneWeights?, ZoneMatchMode, string)> Calls { get; } = [];
+        public SearchResult Search(SearchRequest request)
+        {
+            Calls.Add((request.Weights, request.Mode, request.Query));
+            return inner.Search(request);
+        }
     }
 
     private sealed class FakeProducts(IReadOnlyList<Product> products) : IProductRepository
