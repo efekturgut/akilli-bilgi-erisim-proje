@@ -376,7 +376,7 @@ button:disabled {
 .product-card {
   padding: 1rem;
   border: 1px solid var(--rule);
-  border-radius: 0.75rem;
+  border-radius: 3px;
   background: var(--surface);
 }
 
@@ -424,7 +424,7 @@ button:disabled {
 .error-box {
   padding: 1rem;
   border: 1px solid var(--danger-border);
-  border-radius: 0.75rem;
+  border-radius: 3px;
   background: var(--danger-bg);
   color: var(--danger);
 }
@@ -447,7 +447,7 @@ button:disabled {
 .product-detail {
   padding: 1.5rem;
   border: 1px solid var(--rule);
-  border-radius: 0.75rem;
+  border-radius: 3px;
   background: var(--surface);
 }
 
@@ -464,8 +464,9 @@ button:disabled {
 }
 
 .product-detail-price {
+  font-family: var(--mono);
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 500;
 }
 
 .product-detail-description {
@@ -489,7 +490,7 @@ button:disabled {
   margin-bottom: 1.5rem;
   padding: 1.5rem;
   border: 1px solid var(--rule);
-  border-radius: 0.75rem;
+  border-radius: 3px;
   background: var(--surface);
 }
 
@@ -513,7 +514,7 @@ button:disabled {
 .preprocess-form input {
   padding: 0.5rem;
   border: 1px solid var(--rule);
-  border-radius: 0.5rem;
+  border-radius: 3px;
   font: inherit;
 }
 
@@ -652,7 +653,7 @@ button:disabled {
 .index-form select {
   padding: 0.5rem;
   border: 1px solid var(--rule);
-  border-radius: 0.5rem;
+  border-radius: 3px;
   background: var(--surface);
   color: inherit;
   font: inherit;
@@ -716,7 +717,7 @@ button:disabled {
 .ranking-controls select {
   padding: 0.5rem;
   border: 1px solid var(--rule);
-  border-radius: 0.5rem;
+  border-radius: 3px;
   background: var(--surface);
   color: inherit;
   font: inherit;
@@ -727,7 +728,7 @@ button:disabled {
   margin: 0;
   padding: 1rem;
   border: 1px solid var(--rule);
-  border-radius: 0.75rem;
+  border-radius: 3px;
 }
 
 .weight-panel legend {
@@ -1404,7 +1405,7 @@ button:disabled {
   padding: 0.75rem;
   background: var(--surface);
   border: 1px solid var(--rule);
-  border-radius: 0.5rem;
+  border-radius: 3px;
   color: var(--ink);
 }
 @media (max-width: 64rem) {
