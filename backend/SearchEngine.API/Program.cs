@@ -34,6 +34,8 @@ builder.Services.AddSingleton<IWeightedZoneScorer, SearchEngine.Business.Ranking
 builder.Services.AddSingleton<IProductFilterService, SearchEngine.Business.Filtering.ProductFilterService>();
 builder.Services.AddSingleton<ISearchService, SearchEngine.Business.Search.SearchService>();
 builder.Services.AddSingleton<IPrecisionEvaluator, SearchEngine.Business.Analytics.PrecisionEvaluator>();
+builder.Services.AddSingleton<IClickModel>(_ => new SearchEngine.Business.Analytics.PositionBasedClickModel(
+    SearchEngine.Core.Common.ClickModelParameters.Default));
 builder.Services.AddSingleton<IPrecisionExperimentRunner, SearchEngine.Business.Analytics.PrecisionExperimentRunner>();
 builder.Services.AddSingleton<IExperimentResultStore>(_ => new JsonExperimentResultStore(experimentsDirectory));
 builder.Services.AddProblemDetails();
