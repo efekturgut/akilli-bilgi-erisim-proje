@@ -1,0 +1,289 @@
+﻿combination,mode,query_id,query,estimated_ctr,expected_clicks,first_result_ctr
+Sadece başlık,Proportional,q01,samsung telefon,0.8534,1.6586,0.1000
+Sadece başlık,Proportional,q02,iphone,0.9721,2.7071,0.7000
+Sadece başlık,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q04,samsung kılıf,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q05,xiaomi telefon,0.8152,1.4586,0.1000
+Sadece başlık,Proportional,q06,apple saat,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q07,oyuncu monitör,0.8735,1.7964,0.1000
+Sadece başlık,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q09,gürültü engelleme kulaklık,0.9808,2.9999,0.7000
+Sadece başlık,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q11,macbook,0.9804,2.9781,0.7000
+Sadece başlık,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Sadece başlık,Proportional,q13,1tb ssd,0.6096,0.8599,0.1000
+Sadece başlık,Proportional,q14,powerbank,0.9584,2.3133,0.7000
+Sadece başlık,Proportional,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Sadece başlık,Proportional,q17,samsung monitör,0.8987,1.6135,0.7000
+Sadece başlık,Proportional,q18,ekran kartı,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q01,samsung telefon,0.9685,2.5775,0.7000
+Başlık+Marka,Proportional,q02,iphone,0.9721,2.7071,0.7000
+Başlık+Marka,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q04,samsung kılıf,0.5812,0.8084,0.1000
+Başlık+Marka,Proportional,q05,xiaomi telefon,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q06,apple saat,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q07,oyuncu monitör,0.8735,1.7964,0.1000
+Başlık+Marka,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q09,gürültü engelleme kulaklık,0.9808,2.9999,0.7000
+Başlık+Marka,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q11,macbook,0.9804,2.9781,0.7000
+Başlık+Marka,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Başlık+Marka,Proportional,q13,1tb ssd,0.6096,0.8599,0.1000
+Başlık+Marka,Proportional,q14,powerbank,0.9584,2.3133,0.7000
+Başlık+Marka,Proportional,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Başlık+Marka,Proportional,q17,samsung monitör,0.8987,1.6135,0.7000
+Başlık+Marka,Proportional,q18,ekran kartı,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q01,samsung telefon,0.7920,1.4114,0.1000
+Varsayılan,Proportional,q02,iphone,0.3734,0.4544,0.1000
+Varsayılan,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q04,samsung kılıf,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q05,xiaomi telefon,0.8422,1.6435,0.1000
+Varsayılan,Proportional,q06,apple saat,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q07,oyuncu monitör,0.3734,0.4544,0.1000
+Varsayılan,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q09,gürültü engelleme kulaklık,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q11,macbook,0.9809,3.0071,0.7000
+Varsayılan,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Varsayılan,Proportional,q13,1tb ssd,0.3734,0.4544,0.1000
+Varsayılan,Proportional,q14,powerbank,0.9598,2.3466,0.7000
+Varsayılan,Proportional,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Varsayılan,Proportional,q17,samsung monitör,0.9056,1.6650,0.7000
+Varsayılan,Proportional,q18,ekran kartı,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q01,samsung telefon,0.8079,1.4701,0.1000
+Yorumsuz,Proportional,q02,iphone,0.3734,0.4544,0.1000
+Yorumsuz,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q04,samsung kılıf,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q05,xiaomi telefon,0.8422,1.6435,0.1000
+Yorumsuz,Proportional,q06,apple saat,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q07,oyuncu monitör,0.3734,0.4544,0.1000
+Yorumsuz,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q09,gürültü engelleme kulaklık,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q11,macbook,0.9809,3.0071,0.7000
+Yorumsuz,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Yorumsuz,Proportional,q13,1tb ssd,0.3734,0.4544,0.1000
+Yorumsuz,Proportional,q14,powerbank,0.9598,2.3466,0.7000
+Yorumsuz,Proportional,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Yorumsuz,Proportional,q17,samsung monitör,0.8755,1.4329,0.7000
+Yorumsuz,Proportional,q18,ekran kartı,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q01,samsung telefon,0.8257,1.5392,0.1000
+Marka ağırlıklı,Proportional,q02,iphone,0.7076,1.0999,0.1000
+Marka ağırlıklı,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q04,samsung kılıf,0.3734,0.4544,0.1000
+Marka ağırlıklı,Proportional,q05,xiaomi telefon,0.9378,2.0882,0.7000
+Marka ağırlıklı,Proportional,q06,apple saat,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q07,oyuncu monitör,0.3734,0.4544,0.1000
+Marka ağırlıklı,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q09,gürültü engelleme kulaklık,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q11,macbook,0.9809,3.0071,0.7000
+Marka ağırlıklı,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Marka ağırlıklı,Proportional,q13,1tb ssd,0.3734,0.4544,0.1000
+Marka ağırlıklı,Proportional,q14,powerbank,0.9598,2.3466,0.7000
+Marka ağırlıklı,Proportional,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Marka ağırlıklı,Proportional,q17,samsung monitör,0.9091,1.6913,0.7000
+Marka ağırlıklı,Proportional,q18,ekran kartı,0.9843,3.1805,0.7000
+Eşit,Proportional,q01,samsung telefon,0.8061,1.4629,0.1000
+Eşit,Proportional,q02,iphone,0.6372,0.9128,0.1000
+Eşit,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Eşit,Proportional,q04,samsung kılıf,0.9803,2.9805,0.7000
+Eşit,Proportional,q05,xiaomi telefon,0.9378,2.0882,0.7000
+Eşit,Proportional,q06,apple saat,0.9693,2.5969,0.7000
+Eşit,Proportional,q07,oyuncu monitör,0.3734,0.4544,0.1000
+Eşit,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Eşit,Proportional,q09,gürültü engelleme kulaklık,0.9843,3.1805,0.7000
+Eşit,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Eşit,Proportional,q11,macbook,0.9426,2.1479,0.7000
+Eşit,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Eşit,Proportional,q13,1tb ssd,0.3734,0.4544,0.1000
+Eşit,Proportional,q14,powerbank,0.9590,2.3329,0.7000
+Eşit,Proportional,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Eşit,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Eşit,Proportional,q17,samsung monitör,0.7167,1.0650,0.1000
+Eşit,Proportional,q18,ekran kartı,0.3734,0.4544,0.1000
+Yorum ağırlıklı,Proportional,q01,samsung telefon,0.8079,1.4701,0.1000
+Yorum ağırlıklı,Proportional,q02,iphone,0.7620,1.2805,0.1000
+Yorum ağırlıklı,Proportional,q03,iphone kılıf,0.8755,1.4329,0.7000
+Yorum ağırlıklı,Proportional,q04,samsung kılıf,0.7911,1.0544,0.7000
+Yorum ağırlıklı,Proportional,q05,xiaomi telefon,0.9528,2.2234,0.7000
+Yorum ağırlıklı,Proportional,q06,apple saat,0.9528,2.2234,0.7000
+Yorum ağırlıklı,Proportional,q07,oyuncu monitör,0.3734,0.4544,0.1000
+Yorum ağırlıklı,Proportional,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Proportional,q09,gürültü engelleme kulaklık,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Proportional,q11,macbook,0.9426,2.1479,0.7000
+Yorum ağırlıklı,Proportional,q12,logitech mouse,0.9633,2.4372,0.7000
+Yorum ağırlıklı,Proportional,q13,1tb ssd,0.3734,0.4544,0.1000
+Yorum ağırlıklı,Proportional,q14,powerbank,0.9590,2.3329,0.7000
+Yorum ağırlıklı,Proportional,q15,lenovo dizüstü bilgisayar,0.9633,2.4372,0.7000
+Yorum ağırlıklı,Proportional,q16,sony kulaklık,0.9378,1.9913,0.7000
+Yorum ağırlıklı,Proportional,q17,samsung monitör,0.6266,0.8329,0.1000
+Yorum ağırlıklı,Proportional,q18,ekran kartı,0.3734,0.4544,0.1000
+Sadece başlık,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Sadece başlık,Boolean,q02,iphone,0.9721,2.7071,0.7000
+Sadece başlık,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Sadece başlık,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Sadece başlık,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Sadece başlık,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q11,macbook,0.9804,2.9781,0.7000
+Sadece başlık,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Sadece başlık,Boolean,q13,1tb ssd,0.6096,0.8599,0.1000
+Sadece başlık,Boolean,q14,powerbank,0.9584,2.3133,0.7000
+Sadece başlık,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Sadece başlık,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Sadece başlık,Boolean,q18,ekran kartı,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Başlık+Marka,Boolean,q02,iphone,0.9721,2.7071,0.7000
+Başlık+Marka,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Başlık+Marka,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Başlık+Marka,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Başlık+Marka,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q11,macbook,0.9804,2.9781,0.7000
+Başlık+Marka,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Başlık+Marka,Boolean,q13,1tb ssd,0.6096,0.8599,0.1000
+Başlık+Marka,Boolean,q14,powerbank,0.9584,2.3133,0.7000
+Başlık+Marka,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Başlık+Marka,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Başlık+Marka,Boolean,q18,ekran kartı,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Marka ağırlıklı,Boolean,q02,iphone,0.7076,1.0999,0.1000
+Marka ağırlıklı,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Marka ağırlıklı,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Marka ağırlıklı,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Marka ağırlıklı,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q11,macbook,0.9809,3.0071,0.7000
+Marka ağırlıklı,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Marka ağırlıklı,Boolean,q13,1tb ssd,0.3734,0.4544,0.1000
+Marka ağırlıklı,Boolean,q14,powerbank,0.9598,2.3466,0.7000
+Marka ağırlıklı,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Marka ağırlıklı,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Marka ağırlıklı,Boolean,q18,ekran kartı,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Varsayılan,Boolean,q02,iphone,0.3734,0.4544,0.1000
+Varsayılan,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Varsayılan,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Varsayılan,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Varsayılan,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q11,macbook,0.9809,3.0071,0.7000
+Varsayılan,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Varsayılan,Boolean,q13,1tb ssd,0.3734,0.4544,0.1000
+Varsayılan,Boolean,q14,powerbank,0.9598,2.3466,0.7000
+Varsayılan,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Varsayılan,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Varsayılan,Boolean,q18,ekran kartı,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Yorumsuz,Boolean,q02,iphone,0.3734,0.4544,0.1000
+Yorumsuz,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Yorumsuz,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Yorumsuz,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Yorumsuz,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q11,macbook,0.9809,3.0071,0.7000
+Yorumsuz,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Yorumsuz,Boolean,q13,1tb ssd,0.3734,0.4544,0.1000
+Yorumsuz,Boolean,q14,powerbank,0.9598,2.3466,0.7000
+Yorumsuz,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Yorumsuz,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Yorumsuz,Boolean,q18,ekran kartı,0.9843,3.1805,0.7000
+Eşit,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Eşit,Boolean,q02,iphone,0.6372,0.9128,0.1000
+Eşit,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Eşit,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Eşit,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Eşit,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Eşit,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Eşit,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Eşit,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Eşit,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Eşit,Boolean,q11,macbook,0.9426,2.1479,0.7000
+Eşit,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Eşit,Boolean,q13,1tb ssd,0.3734,0.4544,0.1000
+Eşit,Boolean,q14,powerbank,0.9590,2.3329,0.7000
+Eşit,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Eşit,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Eşit,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Eşit,Boolean,q18,ekran kartı,0.7076,1.0999,0.1000
+Açıklama ağırlıklı,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Açıklama ağırlıklı,Boolean,q02,iphone,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Açıklama ağırlıklı,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Açıklama ağırlıklı,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Açıklama ağırlıklı,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q11,macbook,0.7920,1.4114,0.1000
+Açıklama ağırlıklı,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Açıklama ağırlıklı,Boolean,q13,1tb ssd,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Boolean,q14,powerbank,0.9563,2.2882,0.7000
+Açıklama ağırlıklı,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Açıklama ağırlıklı,Boolean,q18,ekran kartı,0.9530,2.5805,0.1000
+Yorum ağırlıklı,Boolean,q01,samsung telefon,0.0000,0.0000,0.0000
+Yorum ağırlıklı,Boolean,q02,iphone,0.7620,1.2805,0.1000
+Yorum ağırlıklı,Boolean,q03,iphone kılıf,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q04,samsung kılıf,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q05,xiaomi telefon,0.0000,0.0000,0.0000
+Yorum ağırlıklı,Boolean,q06,apple saat,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q07,oyuncu monitör,0.0000,0.0000,0.0000
+Yorum ağırlıklı,Boolean,q08,kablosuz kulaklık,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q09,gürültü engelleme kulaklık,0.0000,0.0000,0.0000
+Yorum ağırlıklı,Boolean,q10,rtx 4060,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q11,macbook,0.9426,2.1479,0.7000
+Yorum ağırlıklı,Boolean,q12,logitech mouse,0.9584,2.3133,0.7000
+Yorum ağırlıklı,Boolean,q13,1tb ssd,0.3734,0.4544,0.1000
+Yorum ağırlıklı,Boolean,q14,powerbank,0.9590,2.3329,0.7000
+Yorum ağırlıklı,Boolean,q15,lenovo dizüstü bilgisayar,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q16,sony kulaklık,0.9843,3.1805,0.7000
+Yorum ağırlıklı,Boolean,q17,samsung monitör,0.8325,1.1417,0.7000
+Yorum ağırlıklı,Boolean,q18,ekran kartı,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q01,samsung telefon,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q02,iphone,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q03,iphone kılıf,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Proportional,q04,samsung kılıf,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Proportional,q05,xiaomi telefon,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q06,apple saat,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q07,oyuncu monitör,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q08,kablosuz kulaklık,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q09,gürültü engelleme kulaklık,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Proportional,q10,rtx 4060,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Proportional,q11,macbook,0.7920,1.4114,0.1000
+Açıklama ağırlıklı,Proportional,q12,logitech mouse,0.9511,2.2586,0.7000
+Açıklama ağırlıklı,Proportional,q13,1tb ssd,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q14,powerbank,0.9563,2.2882,0.7000
+Açıklama ağırlıklı,Proportional,q15,lenovo dizüstü bilgisayar,0.7327,1.1977,0.1000
+Açıklama ağırlıklı,Proportional,q16,sony kulaklık,0.9843,3.1805,0.7000
+Açıklama ağırlıklı,Proportional,q17,samsung monitör,0.3734,0.4544,0.1000
+Açıklama ağırlıklı,Proportional,q18,ekran kartı,0.3734,0.4544,0.1000

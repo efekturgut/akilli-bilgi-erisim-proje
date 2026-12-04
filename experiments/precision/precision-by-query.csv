@@ -1,0 +1,289 @@
+﻿combination,mode,query_id,query,relevant_count,p5,p10
+Sadece başlık,Proportional,q01,samsung telefon,72,0.6,0.5
+Sadece başlık,Proportional,q02,iphone,66,0.8,0.8
+Sadece başlık,Proportional,q03,iphone kılıf,15,1,1
+Sadece başlık,Proportional,q04,samsung kılıf,11,1,1
+Sadece başlık,Proportional,q05,xiaomi telefon,51,0.6,0.4
+Sadece başlık,Proportional,q06,apple saat,15,1,1
+Sadece başlık,Proportional,q07,oyuncu monitör,80,0.4,0.6
+Sadece başlık,Proportional,q08,kablosuz kulaklık,97,1,1
+Sadece başlık,Proportional,q09,gürültü engelleme kulaklık,71,1,0.9
+Sadece başlık,Proportional,q10,rtx 4060,18,1,1
+Sadece başlık,Proportional,q11,macbook,9,1,0.9
+Sadece başlık,Proportional,q12,logitech mouse,6,1,0.6
+Sadece başlık,Proportional,q13,1tb ssd,6,0.2,0.2
+Sadece başlık,Proportional,q14,powerbank,6,1,0.6
+Sadece başlık,Proportional,q15,lenovo dizüstü bilgisayar,27,1,1
+Sadece başlık,Proportional,q16,sony kulaklık,15,1,1
+Sadece başlık,Proportional,q17,samsung monitör,9,0.4,0.3
+Sadece başlık,Proportional,q18,ekran kartı,27,1,1
+Başlık+Marka,Proportional,q01,samsung telefon,72,1,0.7
+Başlık+Marka,Proportional,q02,iphone,66,0.8,0.8
+Başlık+Marka,Proportional,q03,iphone kılıf,15,1,1
+Başlık+Marka,Proportional,q04,samsung kılıf,11,0,0.2
+Başlık+Marka,Proportional,q05,xiaomi telefon,51,1,1
+Başlık+Marka,Proportional,q06,apple saat,15,1,1
+Başlık+Marka,Proportional,q07,oyuncu monitör,80,0.4,0.6
+Başlık+Marka,Proportional,q08,kablosuz kulaklık,97,1,1
+Başlık+Marka,Proportional,q09,gürültü engelleme kulaklık,71,1,0.9
+Başlık+Marka,Proportional,q10,rtx 4060,18,1,1
+Başlık+Marka,Proportional,q11,macbook,9,1,0.9
+Başlık+Marka,Proportional,q12,logitech mouse,6,1,0.6
+Başlık+Marka,Proportional,q13,1tb ssd,6,0.2,0.2
+Başlık+Marka,Proportional,q14,powerbank,6,1,0.6
+Başlık+Marka,Proportional,q15,lenovo dizüstü bilgisayar,27,1,1
+Başlık+Marka,Proportional,q16,sony kulaklık,15,1,1
+Başlık+Marka,Proportional,q17,samsung monitör,9,0.4,0.3
+Başlık+Marka,Proportional,q18,ekran kartı,27,1,1
+Varsayılan,Proportional,q01,samsung telefon,72,0,0.5
+Varsayılan,Proportional,q02,iphone,66,0,0
+Varsayılan,Proportional,q03,iphone kılıf,15,1,1
+Varsayılan,Proportional,q04,samsung kılıf,11,1,1
+Varsayılan,Proportional,q05,xiaomi telefon,51,0.2,0.6
+Varsayılan,Proportional,q06,apple saat,15,1,1
+Varsayılan,Proportional,q07,oyuncu monitör,80,0,0
+Varsayılan,Proportional,q08,kablosuz kulaklık,97,1,1
+Varsayılan,Proportional,q09,gürültü engelleme kulaklık,71,1,1
+Varsayılan,Proportional,q10,rtx 4060,18,1,1
+Varsayılan,Proportional,q11,macbook,9,1,0.9
+Varsayılan,Proportional,q12,logitech mouse,6,1,0.6
+Varsayılan,Proportional,q13,1tb ssd,6,0,0
+Varsayılan,Proportional,q14,powerbank,6,1,0.6
+Varsayılan,Proportional,q15,lenovo dizüstü bilgisayar,27,1,1
+Varsayılan,Proportional,q16,sony kulaklık,15,1,1
+Varsayılan,Proportional,q17,samsung monitör,9,0.6,0.3
+Varsayılan,Proportional,q18,ekran kartı,27,1,1
+Yorumsuz,Proportional,q01,samsung telefon,72,0.2,0.5
+Yorumsuz,Proportional,q02,iphone,66,0,0
+Yorumsuz,Proportional,q03,iphone kılıf,15,1,1
+Yorumsuz,Proportional,q04,samsung kılıf,11,1,1
+Yorumsuz,Proportional,q05,xiaomi telefon,51,0.2,0.6
+Yorumsuz,Proportional,q06,apple saat,15,1,1
+Yorumsuz,Proportional,q07,oyuncu monitör,80,0,0
+Yorumsuz,Proportional,q08,kablosuz kulaklık,97,1,1
+Yorumsuz,Proportional,q09,gürültü engelleme kulaklık,71,1,1
+Yorumsuz,Proportional,q10,rtx 4060,18,1,1
+Yorumsuz,Proportional,q11,macbook,9,1,0.9
+Yorumsuz,Proportional,q12,logitech mouse,6,1,0.6
+Yorumsuz,Proportional,q13,1tb ssd,6,0,0
+Yorumsuz,Proportional,q14,powerbank,6,1,0.6
+Yorumsuz,Proportional,q15,lenovo dizüstü bilgisayar,27,1,1
+Yorumsuz,Proportional,q16,sony kulaklık,15,1,1
+Yorumsuz,Proportional,q17,samsung monitör,9,0.4,0.2
+Yorumsuz,Proportional,q18,ekran kartı,27,1,1
+Marka ağırlıklı,Proportional,q01,samsung telefon,72,0.4,0.5
+Marka ağırlıklı,Proportional,q02,iphone,66,0.2,0.3
+Marka ağırlıklı,Proportional,q03,iphone kılıf,15,1,1
+Marka ağırlıklı,Proportional,q04,samsung kılıf,11,0,0
+Marka ağırlıklı,Proportional,q05,xiaomi telefon,51,0.6,0.6
+Marka ağırlıklı,Proportional,q06,apple saat,15,1,1
+Marka ağırlıklı,Proportional,q07,oyuncu monitör,80,0,0
+Marka ağırlıklı,Proportional,q08,kablosuz kulaklık,97,1,1
+Marka ağırlıklı,Proportional,q09,gürültü engelleme kulaklık,71,1,1
+Marka ağırlıklı,Proportional,q10,rtx 4060,18,1,1
+Marka ağırlıklı,Proportional,q11,macbook,9,1,0.9
+Marka ağırlıklı,Proportional,q12,logitech mouse,6,1,0.6
+Marka ağırlıklı,Proportional,q13,1tb ssd,6,0,0
+Marka ağırlıklı,Proportional,q14,powerbank,6,1,0.6
+Marka ağırlıklı,Proportional,q15,lenovo dizüstü bilgisayar,27,1,1
+Marka ağırlıklı,Proportional,q16,sony kulaklık,15,1,1
+Marka ağırlıklı,Proportional,q17,samsung monitör,9,0.6,0.3
+Marka ağırlıklı,Proportional,q18,ekran kartı,27,1,1
+Sadece başlık,Boolean,q01,samsung telefon,72,0,0
+Sadece başlık,Boolean,q02,iphone,66,0.8,0.8
+Sadece başlık,Boolean,q03,iphone kılıf,15,1,1
+Sadece başlık,Boolean,q04,samsung kılıf,11,1,1
+Sadece başlık,Boolean,q05,xiaomi telefon,51,0,0
+Sadece başlık,Boolean,q06,apple saat,15,1,1
+Sadece başlık,Boolean,q07,oyuncu monitör,80,0,0
+Sadece başlık,Boolean,q08,kablosuz kulaklık,97,1,1
+Sadece başlık,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Sadece başlık,Boolean,q10,rtx 4060,18,1,1
+Sadece başlık,Boolean,q11,macbook,9,1,0.9
+Sadece başlık,Boolean,q12,logitech mouse,6,1,0.6
+Sadece başlık,Boolean,q13,1tb ssd,6,0.2,0.2
+Sadece başlık,Boolean,q14,powerbank,6,1,0.6
+Sadece başlık,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Sadece başlık,Boolean,q16,sony kulaklık,15,1,1
+Sadece başlık,Boolean,q17,samsung monitör,9,0.4,0.2
+Sadece başlık,Boolean,q18,ekran kartı,27,1,1
+Başlık+Marka,Boolean,q01,samsung telefon,72,0,0
+Başlık+Marka,Boolean,q02,iphone,66,0.8,0.8
+Başlık+Marka,Boolean,q03,iphone kılıf,15,1,1
+Başlık+Marka,Boolean,q04,samsung kılıf,11,1,1
+Başlık+Marka,Boolean,q05,xiaomi telefon,51,0,0
+Başlık+Marka,Boolean,q06,apple saat,15,1,1
+Başlık+Marka,Boolean,q07,oyuncu monitör,80,0,0
+Başlık+Marka,Boolean,q08,kablosuz kulaklık,97,1,1
+Başlık+Marka,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Başlık+Marka,Boolean,q10,rtx 4060,18,1,1
+Başlık+Marka,Boolean,q11,macbook,9,1,0.9
+Başlık+Marka,Boolean,q12,logitech mouse,6,1,0.6
+Başlık+Marka,Boolean,q13,1tb ssd,6,0.2,0.2
+Başlık+Marka,Boolean,q14,powerbank,6,1,0.6
+Başlık+Marka,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Başlık+Marka,Boolean,q16,sony kulaklık,15,1,1
+Başlık+Marka,Boolean,q17,samsung monitör,9,0.4,0.2
+Başlık+Marka,Boolean,q18,ekran kartı,27,1,1
+Eşit,Proportional,q01,samsung telefon,72,0.2,0.5
+Eşit,Proportional,q02,iphone,66,0.2,0.2
+Eşit,Proportional,q03,iphone kılıf,15,1,1
+Eşit,Proportional,q04,samsung kılıf,11,1,0.9
+Eşit,Proportional,q05,xiaomi telefon,51,0.6,0.6
+Eşit,Proportional,q06,apple saat,15,1,0.7
+Eşit,Proportional,q07,oyuncu monitör,80,0,0
+Eşit,Proportional,q08,kablosuz kulaklık,97,1,1
+Eşit,Proportional,q09,gürültü engelleme kulaklık,71,1,1
+Eşit,Proportional,q10,rtx 4060,18,1,1
+Eşit,Proportional,q11,macbook,9,0.6,0.6
+Eşit,Proportional,q12,logitech mouse,6,1,0.6
+Eşit,Proportional,q13,1tb ssd,6,0,0
+Eşit,Proportional,q14,powerbank,6,1,0.6
+Eşit,Proportional,q15,lenovo dizüstü bilgisayar,27,1,1
+Eşit,Proportional,q16,sony kulaklık,15,1,1
+Eşit,Proportional,q17,samsung monitör,9,0.4,0.2
+Eşit,Proportional,q18,ekran kartı,27,0,0
+Marka ağırlıklı,Boolean,q01,samsung telefon,72,0,0
+Marka ağırlıklı,Boolean,q02,iphone,66,0.2,0.3
+Marka ağırlıklı,Boolean,q03,iphone kılıf,15,1,1
+Marka ağırlıklı,Boolean,q04,samsung kılıf,11,1,1
+Marka ağırlıklı,Boolean,q05,xiaomi telefon,51,0,0
+Marka ağırlıklı,Boolean,q06,apple saat,15,1,1
+Marka ağırlıklı,Boolean,q07,oyuncu monitör,80,0,0
+Marka ağırlıklı,Boolean,q08,kablosuz kulaklık,97,1,1
+Marka ağırlıklı,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Marka ağırlıklı,Boolean,q10,rtx 4060,18,1,1
+Marka ağırlıklı,Boolean,q11,macbook,9,1,0.9
+Marka ağırlıklı,Boolean,q12,logitech mouse,6,1,0.6
+Marka ağırlıklı,Boolean,q13,1tb ssd,6,0,0
+Marka ağırlıklı,Boolean,q14,powerbank,6,1,0.6
+Marka ağırlıklı,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Marka ağırlıklı,Boolean,q16,sony kulaklık,15,1,1
+Marka ağırlıklı,Boolean,q17,samsung monitör,9,0.4,0.2
+Marka ağırlıklı,Boolean,q18,ekran kartı,27,1,1
+Varsayılan,Boolean,q01,samsung telefon,72,0,0
+Varsayılan,Boolean,q02,iphone,66,0,0
+Varsayılan,Boolean,q03,iphone kılıf,15,1,1
+Varsayılan,Boolean,q04,samsung kılıf,11,1,1
+Varsayılan,Boolean,q05,xiaomi telefon,51,0,0
+Varsayılan,Boolean,q06,apple saat,15,1,1
+Varsayılan,Boolean,q07,oyuncu monitör,80,0,0
+Varsayılan,Boolean,q08,kablosuz kulaklık,97,1,1
+Varsayılan,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Varsayılan,Boolean,q10,rtx 4060,18,1,1
+Varsayılan,Boolean,q11,macbook,9,1,0.9
+Varsayılan,Boolean,q12,logitech mouse,6,1,0.6
+Varsayılan,Boolean,q13,1tb ssd,6,0,0
+Varsayılan,Boolean,q14,powerbank,6,1,0.6
+Varsayılan,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Varsayılan,Boolean,q16,sony kulaklık,15,1,1
+Varsayılan,Boolean,q17,samsung monitör,9,0.4,0.2
+Varsayılan,Boolean,q18,ekran kartı,27,1,1
+Yorumsuz,Boolean,q01,samsung telefon,72,0,0
+Yorumsuz,Boolean,q02,iphone,66,0,0
+Yorumsuz,Boolean,q03,iphone kılıf,15,1,1
+Yorumsuz,Boolean,q04,samsung kılıf,11,1,1
+Yorumsuz,Boolean,q05,xiaomi telefon,51,0,0
+Yorumsuz,Boolean,q06,apple saat,15,1,1
+Yorumsuz,Boolean,q07,oyuncu monitör,80,0,0
+Yorumsuz,Boolean,q08,kablosuz kulaklık,97,1,1
+Yorumsuz,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Yorumsuz,Boolean,q10,rtx 4060,18,1,1
+Yorumsuz,Boolean,q11,macbook,9,1,0.9
+Yorumsuz,Boolean,q12,logitech mouse,6,1,0.6
+Yorumsuz,Boolean,q13,1tb ssd,6,0,0
+Yorumsuz,Boolean,q14,powerbank,6,1,0.6
+Yorumsuz,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Yorumsuz,Boolean,q16,sony kulaklık,15,1,1
+Yorumsuz,Boolean,q17,samsung monitör,9,0.4,0.2
+Yorumsuz,Boolean,q18,ekran kartı,27,1,1
+Açıklama ağırlıklı,Boolean,q01,samsung telefon,72,0,0
+Açıklama ağırlıklı,Boolean,q02,iphone,66,0,0
+Açıklama ağırlıklı,Boolean,q03,iphone kılıf,15,1,1
+Açıklama ağırlıklı,Boolean,q04,samsung kılıf,11,1,1
+Açıklama ağırlıklı,Boolean,q05,xiaomi telefon,51,0,0
+Açıklama ağırlıklı,Boolean,q06,apple saat,15,1,1
+Açıklama ağırlıklı,Boolean,q07,oyuncu monitör,80,0,0
+Açıklama ağırlıklı,Boolean,q08,kablosuz kulaklık,97,1,1
+Açıklama ağırlıklı,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Açıklama ağırlıklı,Boolean,q10,rtx 4060,18,1,1
+Açıklama ağırlıklı,Boolean,q11,macbook,9,0,0.5
+Açıklama ağırlıklı,Boolean,q12,logitech mouse,6,1,0.6
+Açıklama ağırlıklı,Boolean,q13,1tb ssd,6,0,0
+Açıklama ağırlıklı,Boolean,q14,powerbank,6,0.8,0.6
+Açıklama ağırlıklı,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Açıklama ağırlıklı,Boolean,q16,sony kulaklık,15,1,1
+Açıklama ağırlıklı,Boolean,q17,samsung monitör,9,0.4,0.2
+Açıklama ağırlıklı,Boolean,q18,ekran kartı,27,0.8,0.9
+Eşit,Boolean,q01,samsung telefon,72,0,0
+Eşit,Boolean,q02,iphone,66,0.2,0.2
+Eşit,Boolean,q03,iphone kılıf,15,1,1
+Eşit,Boolean,q04,samsung kılıf,11,1,1
+Eşit,Boolean,q05,xiaomi telefon,51,0,0
+Eşit,Boolean,q06,apple saat,15,1,1
+Eşit,Boolean,q07,oyuncu monitör,80,0,0
+Eşit,Boolean,q08,kablosuz kulaklık,97,1,1
+Eşit,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Eşit,Boolean,q10,rtx 4060,18,1,1
+Eşit,Boolean,q11,macbook,9,0.6,0.6
+Eşit,Boolean,q12,logitech mouse,6,1,0.6
+Eşit,Boolean,q13,1tb ssd,6,0,0
+Eşit,Boolean,q14,powerbank,6,1,0.6
+Eşit,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Eşit,Boolean,q16,sony kulaklık,15,1,1
+Eşit,Boolean,q17,samsung monitör,9,0.4,0.2
+Eşit,Boolean,q18,ekran kartı,27,0.2,0.3
+Yorum ağırlıklı,Boolean,q01,samsung telefon,72,0,0
+Yorum ağırlıklı,Boolean,q02,iphone,66,0.2,0.4
+Yorum ağırlıklı,Boolean,q03,iphone kılıf,15,1,1
+Yorum ağırlıklı,Boolean,q04,samsung kılıf,11,1,1
+Yorum ağırlıklı,Boolean,q05,xiaomi telefon,51,0,0
+Yorum ağırlıklı,Boolean,q06,apple saat,15,1,1
+Yorum ağırlıklı,Boolean,q07,oyuncu monitör,80,0,0
+Yorum ağırlıklı,Boolean,q08,kablosuz kulaklık,97,1,1
+Yorum ağırlıklı,Boolean,q09,gürültü engelleme kulaklık,71,0,0
+Yorum ağırlıklı,Boolean,q10,rtx 4060,18,1,1
+Yorum ağırlıklı,Boolean,q11,macbook,9,0.6,0.6
+Yorum ağırlıklı,Boolean,q12,logitech mouse,6,1,0.6
+Yorum ağırlıklı,Boolean,q13,1tb ssd,6,0,0
+Yorum ağırlıklı,Boolean,q14,powerbank,6,1,0.6
+Yorum ağırlıklı,Boolean,q15,lenovo dizüstü bilgisayar,27,1,1
+Yorum ağırlıklı,Boolean,q16,sony kulaklık,15,1,1
+Yorum ağırlıklı,Boolean,q17,samsung monitör,9,0.4,0.2
+Yorum ağırlıklı,Boolean,q18,ekran kartı,27,0,0
+Yorum ağırlıklı,Proportional,q01,samsung telefon,72,0.2,0.5
+Yorum ağırlıklı,Proportional,q02,iphone,66,0.2,0.4
+Yorum ağırlıklı,Proportional,q03,iphone kılıf,15,0.4,0.2
+Yorum ağırlıklı,Proportional,q04,samsung kılıf,11,0.2,0.1
+Yorum ağırlıklı,Proportional,q05,xiaomi telefon,51,1,0.5
+Yorum ağırlıklı,Proportional,q06,apple saat,15,1,0.5
+Yorum ağırlıklı,Proportional,q07,oyuncu monitör,80,0,0
+Yorum ağırlıklı,Proportional,q08,kablosuz kulaklık,97,1,1
+Yorum ağırlıklı,Proportional,q09,gürültü engelleme kulaklık,71,1,1
+Yorum ağırlıklı,Proportional,q10,rtx 4060,18,1,1
+Yorum ağırlıklı,Proportional,q11,macbook,9,0.6,0.6
+Yorum ağırlıklı,Proportional,q12,logitech mouse,6,1,0.6
+Yorum ağırlıklı,Proportional,q13,1tb ssd,6,0,0
+Yorum ağırlıklı,Proportional,q14,powerbank,6,1,0.6
+Yorum ağırlıklı,Proportional,q15,lenovo dizüstü bilgisayar,27,1,0.6
+Yorum ağırlıklı,Proportional,q16,sony kulaklık,15,0.8,0.4
+Yorum ağırlıklı,Proportional,q17,samsung monitör,9,0.2,0.1
+Yorum ağırlıklı,Proportional,q18,ekran kartı,27,0,0
+Açıklama ağırlıklı,Proportional,q01,samsung telefon,72,0,0
+Açıklama ağırlıklı,Proportional,q02,iphone,66,0,0
+Açıklama ağırlıklı,Proportional,q03,iphone kılıf,15,1,1
+Açıklama ağırlıklı,Proportional,q04,samsung kılıf,11,1,1
+Açıklama ağırlıklı,Proportional,q05,xiaomi telefon,51,0,0
+Açıklama ağırlıklı,Proportional,q06,apple saat,15,0,0
+Açıklama ağırlıklı,Proportional,q07,oyuncu monitör,80,0,0
+Açıklama ağırlıklı,Proportional,q08,kablosuz kulaklık,97,0,0
+Açıklama ağırlıklı,Proportional,q09,gürültü engelleme kulaklık,71,1,1
+Açıklama ağırlıklı,Proportional,q10,rtx 4060,18,1,1
+Açıklama ağırlıklı,Proportional,q11,macbook,9,0,0.5
+Açıklama ağırlıklı,Proportional,q12,logitech mouse,6,0.8,0.6
+Açıklama ağırlıklı,Proportional,q13,1tb ssd,6,0,0
+Açıklama ağırlıklı,Proportional,q14,powerbank,6,0.8,0.6
+Açıklama ağırlıklı,Proportional,q15,lenovo dizüstü bilgisayar,27,0,0.4
+Açıklama ağırlıklı,Proportional,q16,sony kulaklık,15,1,1
+Açıklama ağırlıklı,Proportional,q17,samsung monitör,9,0,0
+Açıklama ağırlıklı,Proportional,q18,ekran kartı,27,0,0
