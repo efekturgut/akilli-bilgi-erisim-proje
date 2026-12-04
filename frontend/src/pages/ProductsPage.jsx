@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom'
 import { getProducts } from '../features/products/productsApi.js'
 import ProductCard from '../features/products/ProductCard.jsx'
 import FilterPanel from '../features/filtering/FilterPanel.jsx'
+import FilterSidebar from '../features/filtering/FilterSidebar.jsx'
 import { getFilterOptions } from '../features/filtering/filtersApi.js'
 import {
   emptyFilters,
@@ -82,7 +83,7 @@ export default function ProductsPage() {
       <h1>Ürünler</h1>
 
       <div className="products-layout">
-        <aside className="panel filter-sidebar" aria-label="Filtreler">
+        <FilterSidebar>
           {optionsError && <p className="filter-error">{optionsError}</p>}
           {!optionsError && !options && <p>Filtreler yükleniyor…</p>}
           {options && (
@@ -93,7 +94,7 @@ export default function ProductsPage() {
               onClear={() => applyFilters(emptyFilters)}
             />
           )}
-        </aside>
+        </FilterSidebar>
 
         <section>
           {loading && <p>Yükleniyor…</p>}

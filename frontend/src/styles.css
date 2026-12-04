@@ -1247,10 +1247,47 @@ button:disabled {
   gap: 0.75rem;
 }
 
-/* Dar ekranda panel listenin üstüne gelir. */
+/* Flex düzenli summary'lerde tarayıcı üçgeni kaybolur; durum +/− ile gösterilir. */
+:is(.filter-disclosure, .search-settings) > summary::after {
+  content: '+';
+  margin-left: auto;
+  color: var(--muted);
+  font-family: var(--mono);
+}
+
+:is(.filter-disclosure, .search-settings)[open] > summary::after {
+  content: '−';
+}
+
+/* Geniş ekranda filtreler hep açık; açılır-kapanır başlık yalnızca dar ekranda görünür. */
+.filter-disclosure > summary {
+  display: none;
+}
+
+/* Dar ekranda panel listenin üstüne gelir ve kapalı bir "Filtreler" bölümüne dönüşür. */
 @media (max-width: 48rem) {
   .products-layout {
     grid-template-columns: 1fr;
+  }
+
+  .filter-sidebar {
+    border: 1px solid var(--rule);
+    background: var(--surface);
+  }
+
+  .filter-disclosure > summary {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 0.875rem;
+    font-family: var(--serif);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .filter-disclosure .filter-panel {
+    padding: 0.25rem 0.875rem 0.875rem;
   }
 }
 

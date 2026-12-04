@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import FilterPanel from '../features/filtering/FilterPanel.jsx'
+import FilterSidebar from '../features/filtering/FilterSidebar.jsx'
 import { emptyFilters, isEmptyFilters } from '../features/filtering/filterQuery.js'
 import { getFilterOptions } from '../features/filtering/filtersApi.js'
 import TokenList from '../features/preprocessing/TokenList.jsx'
@@ -181,7 +182,7 @@ export default function SearchPage() {
       <SearchBar initialQuery={state.q} onSearch={(q) => updateSearch({ q })} size="compact" />
 
       <div className="products-layout search-layout">
-        <aside className="panel filter-sidebar" aria-label="Filtreler">
+        <FilterSidebar>
           {filterError && <p className="filter-error" role="alert">Filtre seçenekleri yüklenemedi.</p>}
           {!filterError && !filterOptions && <p role="status">Filtreler yükleniyor…</p>}
           {filterOptions && (
@@ -193,7 +194,7 @@ export default function SearchPage() {
               onClear={() => updateSearch({ filters: emptyFilters })}
             />
           )}
-        </aside>
+        </FilterSidebar>
 
         <section aria-label="Arama sonuçları">
           <details className="panel search-settings">
