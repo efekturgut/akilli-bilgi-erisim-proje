@@ -1,0 +1,2465 @@
+{
+  "runAt": "2026-12-04T10:40:57.8600092+03:00",
+  "parameters": {
+    "relevantAttractiveness": 0.7,
+    "nonRelevantAttractiveness": 0.1,
+    "depth": 10
+  },
+  "queryCount": 18,
+  "productCount": 1060,
+  "indexBuildMilliseconds": 35.5228,
+  "warmupRuns": 5,
+  "measuredRunsPerQuery": 20,
+  "results": [
+    {
+      "combination": {
+        "name": "Sadece ba\u015Fl\u0131k",
+        "description": "Yaln\u0131zca ba\u015Fl\u0131k b\u00F6lgesi dikkate al\u0131n\u0131r",
+        "weights": {
+          "title": 1,
+          "brand": 0,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.9322,
+      "meanExpectedClicks": 2.5704,
+      "meanFirstResultCtr": 0.5667,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.8534,
+          "expectedClicks": 1.6586,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.9721,
+          "expectedClicks": 2.7071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.8152,
+          "expectedClicks": 1.4586,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.8735,
+          "expectedClicks": 1.7964,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9808,
+          "expectedClicks": 2.9999,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9804,
+          "expectedClicks": 2.9781,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.6096,
+          "expectedClicks": 0.8599,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8987,
+          "expectedClicks": 1.6135,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Ba\u015Fl\u0131k\u002BMarka",
+        "description": "Ba\u015Fl\u0131k ve marka e\u015Fit a\u011F\u0131rl\u0131kta, di\u011Ferleri yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.5,
+          "brand": 0.5,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.9256,
+      "meanExpectedClicks": 2.5853,
+      "meanFirstResultCtr": 0.6,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.9685,
+          "expectedClicks": 2.5775,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.9721,
+          "expectedClicks": 2.7071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.5812,
+          "expectedClicks": 0.8084,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.8735,
+          "expectedClicks": 1.7964,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9808,
+          "expectedClicks": 2.9999,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9804,
+          "expectedClicks": 2.9781,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.6096,
+          "expectedClicks": 0.8599,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8987,
+          "expectedClicks": 1.6135,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Varsay\u0131lan",
+        "description": "Projenin varsay\u0131lan a\u011F\u0131rl\u0131klar\u0131",
+        "weights": {
+          "title": 0.4,
+          "brand": 0.3,
+          "description": 0.2,
+          "review": 0.1
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.8568,
+      "meanExpectedClicks": 2.361,
+      "meanFirstResultCtr": 0.5333,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.792,
+          "expectedClicks": 1.4114,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.8422,
+          "expectedClicks": 1.6435,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9809,
+          "expectedClicks": 3.0071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9598,
+          "expectedClicks": 2.3466,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.9056,
+          "expectedClicks": 1.665,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorumsuz",
+        "description": "Yorum b\u00F6lgesi yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.45,
+          "brand": 0.35,
+          "description": 0.2,
+          "review": 0
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.856,
+      "meanExpectedClicks": 2.3514,
+      "meanFirstResultCtr": 0.5333,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.8079,
+          "expectedClicks": 1.4701,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.8422,
+          "expectedClicks": 1.6435,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9809,
+          "expectedClicks": 3.0071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9598,
+          "expectedClicks": 2.3466,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8755,
+          "expectedClicks": 1.4329,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Marka a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Marka b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.6,
+          "description": 0.1,
+          "review": 0.1
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.8488,
+      "meanExpectedClicks": 2.2787,
+      "meanFirstResultCtr": 0.5333,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.8257,
+          "expectedClicks": 1.5392,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.7076,
+          "expectedClicks": 1.0999,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.9378,
+          "expectedClicks": 2.0882,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9809,
+          "expectedClicks": 3.0071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9598,
+          "expectedClicks": 2.3466,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.9091,
+          "expectedClicks": 1.6913,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "E\u015Fit",
+        "description": "T\u00FCm b\u00F6lgeler e\u015Fit a\u011F\u0131rl\u0131kta",
+        "weights": {
+          "title": 0.25,
+          "brand": 0.25,
+          "description": 0.25,
+          "review": 0.25
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.8299,
+      "meanExpectedClicks": 2.1372,
+      "meanFirstResultCtr": 0.5,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.8061,
+          "expectedClicks": 1.4629,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.6372,
+          "expectedClicks": 0.9128,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9803,
+          "expectedClicks": 2.9805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.9378,
+          "expectedClicks": 2.0882,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9693,
+          "expectedClicks": 2.5969,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9426,
+          "expectedClicks": 2.1479,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.959,
+          "expectedClicks": 2.3329,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.7167,
+          "expectedClicks": 1.065,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorum a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Kullan\u0131c\u0131 yorumlar\u0131 \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.1,
+          "brand": 0.1,
+          "description": 0.1,
+          "review": 0.7
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.8116,
+      "meanExpectedClicks": 1.8205,
+      "meanFirstResultCtr": 0.5,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.8079,
+          "expectedClicks": 1.4701,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.762,
+          "expectedClicks": 1.2805,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.8755,
+          "expectedClicks": 1.4329,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.7911,
+          "expectedClicks": 1.0544,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.9528,
+          "expectedClicks": 2.2234,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9528,
+          "expectedClicks": 2.2234,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9426,
+          "expectedClicks": 2.1479,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.959,
+          "expectedClicks": 2.3329,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9633,
+          "expectedClicks": 2.4372,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9378,
+          "expectedClicks": 1.9913,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.6266,
+          "expectedClicks": 0.8329,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Sadece ba\u015Fl\u0131k",
+        "description": "Yaln\u0131zca ba\u015Fl\u0131k b\u00F6lgesi dikkate al\u0131n\u0131r",
+        "weights": {
+          "title": 1,
+          "brand": 0,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.7326,
+      "meanExpectedClicks": 2.0976,
+      "meanFirstResultCtr": 0.5111,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.9721,
+          "expectedClicks": 2.7071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9804,
+          "expectedClicks": 2.9781,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.6096,
+          "expectedClicks": 0.8599,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Ba\u015Fl\u0131k\u002BMarka",
+        "description": "Ba\u015Fl\u0131k ve marka e\u015Fit a\u011F\u0131rl\u0131kta, di\u011Ferleri yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.5,
+          "brand": 0.5,
+          "description": 0,
+          "review": 0
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.7326,
+      "meanExpectedClicks": 2.0976,
+      "meanFirstResultCtr": 0.5111,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.9721,
+          "expectedClicks": 2.7071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9804,
+          "expectedClicks": 2.9781,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.6096,
+          "expectedClicks": 0.8599,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Marka a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Marka b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.6,
+          "description": 0.1,
+          "review": 0.1
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.7048,
+      "meanExpectedClicks": 1.9893,
+      "meanFirstResultCtr": 0.4778,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.7076,
+          "expectedClicks": 1.0999,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9809,
+          "expectedClicks": 3.0071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9598,
+          "expectedClicks": 2.3466,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Varsay\u0131lan",
+        "description": "Projenin varsay\u0131lan a\u011F\u0131rl\u0131klar\u0131",
+        "weights": {
+          "title": 0.4,
+          "brand": 0.3,
+          "description": 0.2,
+          "review": 0.1
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.6863,
+      "meanExpectedClicks": 1.9534,
+      "meanFirstResultCtr": 0.4778,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9809,
+          "expectedClicks": 3.0071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9598,
+          "expectedClicks": 2.3466,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorumsuz",
+        "description": "Yorum b\u00F6lgesi yok say\u0131l\u0131r",
+        "weights": {
+          "title": 0.45,
+          "brand": 0.35,
+          "description": 0.2,
+          "review": 0
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.6863,
+      "meanExpectedClicks": 1.9534,
+      "meanFirstResultCtr": 0.4778,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9809,
+          "expectedClicks": 3.0071,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9598,
+          "expectedClicks": 2.3466,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "E\u015Fit",
+        "description": "T\u00FCm b\u00F6lgeler e\u015Fit a\u011F\u0131rl\u0131kta",
+        "weights": {
+          "title": 0.25,
+          "brand": 0.25,
+          "description": 0.25,
+          "review": 0.25
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.6834,
+      "meanExpectedClicks": 1.8148,
+      "meanFirstResultCtr": 0.4444,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.6372,
+          "expectedClicks": 0.9128,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9426,
+          "expectedClicks": 2.1479,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.959,
+          "expectedClicks": 2.3329,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.7076,
+          "expectedClicks": 1.0999,
+          "firstResultCtr": 0.1
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "A\u00E7\u0131klama a\u011F\u0131rl\u0131kl\u0131",
+        "description": "A\u00E7\u0131klama b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.1,
+          "description": 0.6,
+          "review": 0.1
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.6739,
+      "meanExpectedClicks": 1.8282,
+      "meanFirstResultCtr": 0.4111,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.792,
+          "expectedClicks": 1.4114,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9563,
+          "expectedClicks": 2.2882,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.953,
+          "expectedClicks": 2.5805,
+          "firstResultCtr": 0.1
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "Yorum a\u011F\u0131rl\u0131kl\u0131",
+        "description": "Kullan\u0131c\u0131 yorumlar\u0131 \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.1,
+          "brand": 0.1,
+          "description": 0.1,
+          "review": 0.7
+        }
+      },
+      "mode": "Boolean",
+      "meanEstimatedCtr": 0.6718,
+      "meanExpectedClicks": 1.7994,
+      "meanFirstResultCtr": 0.4444,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.762,
+          "expectedClicks": 1.2805,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0,
+          "expectedClicks": 0,
+          "firstResultCtr": 0
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.9426,
+          "expectedClicks": 2.1479,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9584,
+          "expectedClicks": 2.3133,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.959,
+          "expectedClicks": 2.3329,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.8325,
+          "expectedClicks": 1.1417,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        }
+      ]
+    },
+    {
+      "combination": {
+        "name": "A\u00E7\u0131klama a\u011F\u0131rl\u0131kl\u0131",
+        "description": "A\u00E7\u0131klama b\u00F6lgesi \u00F6ne \u00E7\u0131kar\u0131l\u0131r",
+        "weights": {
+          "title": 0.2,
+          "brand": 0.1,
+          "description": 0.6,
+          "review": 0.1
+        }
+      },
+      "mode": "Proportional",
+      "meanEstimatedCtr": 0.6508,
+      "meanExpectedClicks": 1.5082,
+      "meanFirstResultCtr": 0.3333,
+      "queries": [
+        {
+          "queryId": "q01",
+          "query": "samsung telefon",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q02",
+          "query": "iphone",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q03",
+          "query": "iphone k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q04",
+          "query": "samsung k\u0131l\u0131f",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q05",
+          "query": "xiaomi telefon",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q06",
+          "query": "apple saat",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q07",
+          "query": "oyuncu monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q08",
+          "query": "kablosuz kulakl\u0131k",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q09",
+          "query": "g\u00FCr\u00FClt\u00FC engelleme kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q10",
+          "query": "rtx 4060",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q11",
+          "query": "macbook",
+          "estimatedCtr": 0.792,
+          "expectedClicks": 1.4114,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q12",
+          "query": "logitech mouse",
+          "estimatedCtr": 0.9511,
+          "expectedClicks": 2.2586,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q13",
+          "query": "1tb ssd",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q14",
+          "query": "powerbank",
+          "estimatedCtr": 0.9563,
+          "expectedClicks": 2.2882,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q15",
+          "query": "lenovo diz\u00FCst\u00FC bilgisayar",
+          "estimatedCtr": 0.7327,
+          "expectedClicks": 1.1977,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q16",
+          "query": "sony kulakl\u0131k",
+          "estimatedCtr": 0.9843,
+          "expectedClicks": 3.1805,
+          "firstResultCtr": 0.7
+        },
+        {
+          "queryId": "q17",
+          "query": "samsung monit\u00F6r",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        },
+        {
+          "queryId": "q18",
+          "query": "ekran kart\u0131",
+          "estimatedCtr": 0.3734,
+          "expectedClicks": 0.4544,
+          "firstResultCtr": 0.1
+        }
+      ]
+    }
+  ],
+  "latencies": [
+    {
+      "combinationName": "Sadece ba\u015Fl\u0131k",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2017,
+      "medianMs": 0.168,
+      "p95Ms": 0.5313,
+      "maxMs": 0.7991
+    },
+    {
+      "combinationName": "Ba\u015Fl\u0131k\u002BMarka",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.1969,
+      "medianMs": 0.1671,
+      "p95Ms": 0.4885,
+      "maxMs": 0.9748
+    },
+    {
+      "combinationName": "Varsay\u0131lan",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2426,
+      "medianMs": 0.2005,
+      "p95Ms": 0.6675,
+      "maxMs": 1.2571
+    },
+    {
+      "combinationName": "Yorumsuz",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2117,
+      "medianMs": 0.1656,
+      "p95Ms": 0.5279,
+      "maxMs": 1.5201
+    },
+    {
+      "combinationName": "Marka a\u011F\u0131rl\u0131kl\u0131",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2301,
+      "medianMs": 0.1889,
+      "p95Ms": 0.6507,
+      "maxMs": 1.254
+    },
+    {
+      "combinationName": "E\u015Fit",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2479,
+      "medianMs": 0.186,
+      "p95Ms": 0.6817,
+      "maxMs": 6.2793
+    },
+    {
+      "combinationName": "Yorum a\u011F\u0131rl\u0131kl\u0131",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2191,
+      "medianMs": 0.1726,
+      "p95Ms": 0.6116,
+      "maxMs": 1.1184
+    },
+    {
+      "combinationName": "Sadece ba\u015Fl\u0131k",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.1568,
+      "medianMs": 0.1267,
+      "p95Ms": 0.374,
+      "maxMs": 0.9758
+    },
+    {
+      "combinationName": "Ba\u015Fl\u0131k\u002BMarka",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.1644,
+      "medianMs": 0.1346,
+      "p95Ms": 0.4004,
+      "maxMs": 0.8007
+    },
+    {
+      "combinationName": "Marka a\u011F\u0131rl\u0131kl\u0131",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.1681,
+      "medianMs": 0.1335,
+      "p95Ms": 0.4609,
+      "maxMs": 0.8059
+    },
+    {
+      "combinationName": "Varsay\u0131lan",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.166,
+      "medianMs": 0.134,
+      "p95Ms": 0.3976,
+      "maxMs": 1.0974
+    },
+    {
+      "combinationName": "Yorumsuz",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.159,
+      "medianMs": 0.1304,
+      "p95Ms": 0.3675,
+      "maxMs": 1.0402
+    },
+    {
+      "combinationName": "E\u015Fit",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.1635,
+      "medianMs": 0.1355,
+      "p95Ms": 0.3852,
+      "maxMs": 0.8307
+    },
+    {
+      "combinationName": "A\u00E7\u0131klama a\u011F\u0131rl\u0131kl\u0131",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.1543,
+      "medianMs": 0.1297,
+      "p95Ms": 0.3576,
+      "maxMs": 0.716
+    },
+    {
+      "combinationName": "Yorum a\u011F\u0131rl\u0131kl\u0131",
+      "mode": "Boolean",
+      "runs": 360,
+      "meanMs": 0.1635,
+      "medianMs": 0.1334,
+      "p95Ms": 0.4359,
+      "maxMs": 0.8197
+    },
+    {
+      "combinationName": "A\u00E7\u0131klama a\u011F\u0131rl\u0131kl\u0131",
+      "mode": "Proportional",
+      "runs": 360,
+      "meanMs": 0.2204,
+      "medianMs": 0.1816,
+      "p95Ms": 0.5521,
+      "maxMs": 1.396
+    }
+  ]
+}
