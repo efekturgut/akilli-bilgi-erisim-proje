@@ -819,6 +819,28 @@ button:disabled {
   white-space: nowrap;
 }
 
+.search-card-match {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+}
+.search-match-label {
+  color: #52657a;
+  font-size: 0.75rem;
+}
+.search-weak-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  background: #f1f5f9;
+}
+.search-weak-info p { flex: 1 1 16rem; margin: 0; }
+@media (max-width: 40rem) {
+  .search-card-match { grid-column: 2 / -1; }
+}
+
 .search-suggestions {
   margin-top: 0.75rem;
 }
