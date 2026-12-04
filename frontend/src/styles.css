@@ -62,14 +62,139 @@ textarea {
   accent-color: var(--accent);
 }
 
+/* --- Ana sayfa: solda arama, sağda sıralama modeli özeti --- */
 .home {
-  max-width: 42rem;
-  margin-inline: auto;
-  padding: clamp(2rem, 10vw, 6rem) 1.25rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  padding-block: clamp(1rem, 6vh, 4rem) 2rem;
 }
 
 .home h1 {
-  text-align: center;
+  margin-bottom: 0.875rem;
+  font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+  line-height: 1.05;
+}
+
+.home-eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.home-abstract {
+  max-width: 34rem;
+  margin: 0 0 1.75rem;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  line-height: 1.45;
+}
+
+.home-examples {
+  margin: 0.875rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.home-examples a {
+  color: var(--ink);
+  font-family: var(--mono);
+}
+
+.home-model {
+  align-self: start;
+  padding: 1.25rem 1.375rem;
+  border: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.home-model h2 {
+  margin-bottom: 0.75rem;
+}
+
+.home-formula {
+  margin: 0 0 1rem;
+  padding: 0.75rem;
+  overflow-x: auto;
+  background: var(--paper);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.home-weights {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.home-weights th,
+.home-weights td {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+
+.home-weights th:last-child,
+.home-weights td:last-child {
+  font-family: var(--mono);
+  text-align: right;
+}
+
+.home-weights caption {
+  caption-side: bottom;
+  padding-top: 0.625rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.home-corpus {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 1.125rem 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.home-corpus div {
+  padding-top: 0.625rem;
+}
+
+.home-corpus dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.home-corpus dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* Bölge renk örneği; data-zone ile renk seçilir */
+.zone-swatch {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  margin-right: 0.5rem;
+  border-radius: 1px;
+}
+
+.zone-swatch[data-zone='title'] { background: var(--z-title); }
+.zone-swatch[data-zone='brand'] { background: var(--z-brand); }
+.zone-swatch[data-zone='description'] { background: var(--z-desc); }
+.zone-swatch[data-zone='review'] { background: var(--z-review); }
+
+@media (max-width: 60rem) {
+  .home {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
 }
 
 h1 {
@@ -83,22 +208,18 @@ h1 {
 .connection {
   display: flex;
   align-items: center;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 0.5rem 0.75rem;
-  box-sizing: border-box;
-  width: fit-content;
-  max-width: 100%;
-  margin: 1.25rem auto 0;
-  padding: 0.5rem 0.75rem;
-  border: 1px solid var(--rule);
-  border-radius: 0.75rem;
-  background: var(--surface);
-  font-size: 0.875rem;
+  gap: 0.5rem 0.875rem;
+  margin-top: 2.25rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.85rem;
 }
 
 .connection h2 {
+  font-family: var(--sans);
   font-size: inherit;
+  font-weight: 700;
 }
 
 .connection button {
@@ -813,9 +934,9 @@ button:disabled {
   white-space: nowrap;
 }
 
+/* Arama kutusu: input ve düğme bitişik; sorgu mono yazı tipiyle */
 .search-bar {
   display: flex;
-  gap: 0.5rem;
 }
 
 .search-bar input {
@@ -823,15 +944,24 @@ button:disabled {
   min-width: 0;
   padding: 0.625rem 0.875rem;
   border: 1px solid var(--rule-strong);
-  border-radius: 0.375rem;
+  border-right: 0;
+  border-radius: 3px 0 0 3px;
   color: inherit;
-  font: inherit;
+  font-family: var(--mono);
+}
+
+.search-bar input:focus-visible {
+  outline-offset: -1px;
+}
+
+.search-bar button {
+  border-radius: 0 3px 3px 0;
 }
 
 .search-bar[data-size='large'] input,
 .search-bar[data-size='large'] button {
-  padding: 0.875rem 1rem;
-  font-size: 1.125rem;
+  padding: 0.875rem 1.25rem;
+  font-size: 1.0625rem;
 }
 
 .search-layout {
