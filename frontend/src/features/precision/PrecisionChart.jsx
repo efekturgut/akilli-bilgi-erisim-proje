@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { formatPrecision, toChartRows } from './precisionData.js'
-
-const COLORS = { proportional: '#1D4ED8', boolean: '#C2410C' }
+import { MODE_COLORS } from '../../components/chartColors.js'
 
 // Kombinasyon başına Proportional ve Boolean çubuklarını yan yana gösteren yatay çubuk grafik.
 export default function PrecisionChart({ result }) {
@@ -28,8 +27,8 @@ export default function PrecisionChart({ result }) {
           <YAxis type="category" dataKey="name" width={140} />
           <Tooltip formatter={(value) => formatPrecision(value)} />
           <Legend />
-          <Bar dataKey={`proportional${metric}`} name="Proportional" fill={COLORS.proportional} />
-          <Bar dataKey={`boolean${metric}`} name="Boolean" fill={COLORS.boolean} />
+          <Bar dataKey={`proportional${metric}`} name="Proportional" fill={MODE_COLORS.proportional} />
+          <Bar dataKey={`boolean${metric}`} name="Boolean" fill={MODE_COLORS.boolean} />
         </BarChart>
       </ResponsiveContainer>
     </div>

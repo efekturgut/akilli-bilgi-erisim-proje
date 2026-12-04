@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { formatProbability, toCtrChartRows } from './ctrData.js'
+import { MODE_COLORS } from '../../components/chartColors.js'
 
 export default function CtrChart({ latest }) {
   const [metric, setMetric] = useState('ctr')
@@ -17,8 +18,8 @@ export default function CtrChart({ latest }) {
         <XAxis type="number" domain={metric === 'expected' ? [0, 'auto'] : [0, 1]} />
         <YAxis type="category" dataKey="name" width={140} />
         <Tooltip formatter={formatProbability} /><Legend />
-        <Bar dataKey="proportional" name="Proportional" fill="#1D4ED8" />
-        <Bar dataKey="boolean" name="Boolean" fill="#C2410C" />
+        <Bar dataKey="proportional" name="Proportional" fill={MODE_COLORS.proportional} />
+        <Bar dataKey="boolean" name="Boolean" fill={MODE_COLORS.boolean} />
       </BarChart>
     </ResponsiveContainer>
   </div>

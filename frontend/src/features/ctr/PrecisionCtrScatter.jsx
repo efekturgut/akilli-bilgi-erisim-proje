@@ -1,5 +1,6 @@
 import { CartesianGrid, Legend, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis } from 'recharts'
 import { formatProbability, toScatterPoints } from './ctrData.js'
+import { MODE_COLORS } from '../../components/chartColors.js'
 
 function PointTooltip({ active, payload }) {
   const point = payload?.[0]?.payload
@@ -20,8 +21,8 @@ export default function PrecisionCtrScatter({ summary }) {
       <XAxis type="number" dataKey="x" name="P@10" domain={[0, 1]} label={{ value: 'P@10', position: 'insideBottom', offset: -12 }} />
       <YAxis type="number" dataKey="y" name="Tahmini CTR" domain={[0, 1]} label={{ value: 'Tahmini CTR', angle: -90, position: 'insideLeft' }} />
       <Tooltip content={<PointTooltip />} /><Legend verticalAlign="top" />
-      <Scatter name="Proportional" data={points.filter(p => p.mode === 'Proportional')} fill="#1D4ED8" />
-      <Scatter name="Boolean" data={points.filter(p => p.mode === 'Boolean')} fill="#C2410C" />
+      <Scatter name="Proportional" data={points.filter(p => p.mode === 'Proportional')} fill={MODE_COLORS.proportional} />
+      <Scatter name="Boolean" data={points.filter(p => p.mode === 'Boolean')} fill={MODE_COLORS.boolean} />
     </ScatterChart>
   </ResponsiveContainer>
 }
