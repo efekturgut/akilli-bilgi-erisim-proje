@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { formatMs, toLatencyRows } from './ctrData.js'
+import { MODE_COLORS } from '../../components/chartColors.js'
 
 export default function LatencyChart({ latest }) {
   const [metric, setMetric] = useState('Median')
@@ -16,8 +17,8 @@ export default function LatencyChart({ latest }) {
         <CartesianGrid strokeDasharray="3 3" horizontal={false} />
         <XAxis type="number" unit=" ms" /><YAxis type="category" dataKey="name" width={140} />
         <Tooltip formatter={formatMs} /><Legend />
-        <Bar dataKey={`proportional${metric}`} name="Proportional" fill="#1D4ED8" />
-        <Bar dataKey={`boolean${metric}`} name="Boolean" fill="#C2410C" />
+        <Bar dataKey={`proportional${metric}`} name="Proportional" fill={MODE_COLORS.proportional} />
+        <Bar dataKey={`boolean${metric}`} name="Boolean" fill={MODE_COLORS.boolean} />
       </BarChart>
     </ResponsiveContainer>
   </div>

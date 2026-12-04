@@ -1,20 +1,37 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import FilterPanel from '../features/filtering/FilterPanel.jsx'
+import FilterSidebar from '../features/filtering/FilterSidebar.jsx'
 import { emptyFilters, isEmptyFilters } from '../features/filtering/filterQuery.js'
 import { getFilterOptions } from '../features/filtering/filtersApi.js'
 import TokenList from '../features/preprocessing/TokenList.jsx'
 import WeightPanel from '../features/ranking/WeightPanel.jsx'
-import { DEFAULT_WEIGHTS, isValidWeights } from '../features/ranking/weights.js'
+import { DEFAULT_WEIGHTS, isValidWeights, ZONE_LABELS } from '../features/ranking/weights.js'
 import ActiveFilters from '../features/search/ActiveFilters.jsx'
 import NoResults from '../features/search/NoResults.jsx'
 import SearchBar from '../features/search/SearchBar.jsx'
 import SearchResultCard from '../features/search/SearchResultCard.jsx'
 import { searchProducts } from '../features/search/searchApi.js'
-import { isWeakResultSet } from '../features/search/matchInfo.js'
+import { isWeakResultSet, ZONE_ABBREVIATIONS } from '../features/search/matchInfo.js'
 import { paramsToSearchState, searchStateToParams } from '../features/search/searchParams.js'
 
 const numberFormat = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 3 })
+const MODE_LABELS = { proportional: 'Proportional', boolean: 'Boolean' }
+
+// Uygulanan ayarların kısa gösterimi, ör. "Proportional · 0.4·sB + 0.3·sM + 0.2·sA + 0.1·sY".
+function RankingFormula({ mode, weights }) {
+  return (
+    <span className="search-settings-formula">
+      <span lang="en">{MODE_LABELS[mode] ?? mode}</span> ·{' '}
+      {Object.keys(ZONE_LABELS).map((zone, index) => (
+        <span key={zone}>
+          {index > 0 && ' + '}
+          {Number(weights[zone].toFixed(2))}·s<sub>{ZONE_ABBREVIATIONS[zone]}</sub>
+        </span>
+      ))}
+    </span>
+  )
+}
 
 function RankingSettings({ mode, weights, onApply }) {
   const [draftMode, setDraftMode] = useState(mode)
@@ -69,6 +86,23 @@ function SearchResults({ data, state, updateSearch }) {
         <p>Bu sayfada ürün yok.</p>
       ) : (
         <div className="search-result-list">
+          <ul className="zone-legend" aria-label="Bölge kısaltmaları ve renkleri">
+            {Object.entries(ZONE_LABELS).map(([zone, label]) => (
+              <li key={zone}>
+                <span className="zone-swatch" data-zone={zone} aria-hidden="true" />
+                {ZONE_ABBREVIATIONS[zone]} = {label}
+              </li>
+            ))}
+          </ul>
+          {/* Sütun başlıkları yalnızca görsel; her kart kendi etiketlerini taşır. */}
+          <div className="search-result-head" aria-hidden="true">
+            <span>#</span>
+            <span>Ürün</span>
+            <span>Fiyat</span>
+            <span>Puan</span>
+            <span>Bölge katkıları (w·s)</span>
+            <span>Skor</span>
+          </div>
           {data.items.map((item) => (
             <SearchResultCard key={item.productId} item={item} weights={data.weights} />
           ))}
@@ -148,7 +182,7 @@ export default function SearchPage() {
       <SearchBar initialQuery={state.q} onSearch={(q) => updateSearch({ q })} size="compact" />
 
       <div className="products-layout search-layout">
-        <aside className="panel filter-sidebar" aria-label="Filtreler">
+        <FilterSidebar>
           {filterError && <p className="filter-error" role="alert">Filtre seçenekleri yüklenemedi.</p>}
           {!filterError && !filterOptions && <p role="status">Filtreler yükleniyor…</p>}
           {filterOptions && (
@@ -160,21 +194,26 @@ export default function SearchPage() {
               onClear={() => updateSearch({ filters: emptyFilters })}
             />
           )}
-        </aside>
+        </FilterSidebar>
 
         <section aria-label="Arama sonuçları">
           <details className="panel search-settings">
-            <summary>Sıralama ayarları</summary>
+            <summary>
+              <span className="search-settings-title">Sıralama ayarları</span>
+              <RankingFormula mode={state.mode} weights={state.weights} />
+            </summary>
             <RankingSettings key={settingsKey} mode={state.mode} weights={state.weights} onApply={updateSearch} />
           </details>
 
           {hasQuery && data && (
             <div className="result-count search-summary">
-              <span>
-                {numberFormat.format(data.totalMatches)} sonuç · {numberFormat.format(data.candidateCount)} aday · terimler:
-              </span>
-              <TokenList tokens={data.terms} />
-              <span>· {numberFormat.format(data.elapsedMilliseconds)} ms</span>
+              <p className="search-summary-count">
+                {numberFormat.format(data.totalMatches)} sonuç · {numberFormat.format(data.candidateCount)} aday ·{' '}
+                {numberFormat.format(data.elapsedMilliseconds)} ms
+              </p>
+              <div className="search-summary-terms">
+                Terimler: <TokenList tokens={data.terms} />
+              </div>
             </div>
           )}
           <ActiveFilters filters={state.filters} onChange={(filters) => updateSearch({ filters })} />

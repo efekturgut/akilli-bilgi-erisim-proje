@@ -1,16 +1,16 @@
 import { useState } from 'react'
 import { formatPrecision, queryMatrix } from './precisionData.js'
 
-// Renk ölçeği: 0 → açık gri (#f1f5f9), 1 → koyu yeşil (#114c29), arası doğrusal.
+// Renk ölçeği: 0 → kâğıt tonu (#f3efe4), 1 → koyu yeşil (#114c29), arası doğrusal.
 // Metin rengi eşiği (0.65) 0.1'lik adımlarda WCAG AA 4.5:1 kontrastı sağlayacak şekilde seçildi.
-const LOW = [241, 245, 249]
+const LOW = [243, 239, 228]
 const HIGH = [17, 76, 41]
 
 function cellStyle(value) {
   if (typeof value !== 'number' || !Number.isFinite(value)) return undefined
   const t = Math.min(1, Math.max(0, value))
   const rgb = LOW.map((low, i) => Math.round(low + (HIGH[i] - low) * t))
-  return { backgroundColor: `rgb(${rgb.join(', ')})`, color: t >= 0.65 ? '#ffffff' : '#0f172a' }
+  return { backgroundColor: `rgb(${rgb.join(', ')})`, color: t >= 0.65 ? '#ffffff' : '#1c1b19' }
 }
 
 // Sorgu × kombinasyon Precision matrisi; queries: test sorguları (niyet ve kural için).
