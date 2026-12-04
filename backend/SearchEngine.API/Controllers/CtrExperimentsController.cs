@@ -23,11 +23,17 @@ public sealed record CtrRunResponse(DateTimeOffset RunAt, int QueryCount, int Pr
     : CtrExperimentResponse(RunAt, QueryCount, ProductCount, IndexBuildMilliseconds, WarmupRuns,
         MeasuredRunsPerQuery, Parameters, Results, Latencies);
 
+public sealed record ExperimentSummaryRow(string Name, string Mode, ZoneWeights Weights,
+    double? PrecisionAt5, double? PrecisionAt10, double? EstimatedCtr, double? ExpectedClicks,
+    double? FirstResultCtr, double? MedianMs, double? P95Ms);
+public sealed record ExperimentSummaryResponse(DateTimeOffset? PrecisionRunAt, DateTimeOffset? CtrRunAt,
+    IReadOnlyList<ExperimentSummaryRow> Results);
+
 /// <summary>Tahmini CTR deneyini ve modelin varsayılan parametrelerini sunar.</summary>
 [ApiController]
 [Route("api/experiments")]
 public sealed class CtrExperimentsController(ICtrExperimentRunner runner, ICtrResultStore store,
-    IClickModel model, ClickModelParameters parameters) : ControllerBase
+    IClickModel model, ClickModelParameters parameters, IExperimentResultStore precisionStore) : ControllerBase
 {
     [HttpGet("ctr/parameters")]
     public ActionResult<ClickParametersResponse> GetParameters() => new ClickParametersResponse(
@@ -55,6 +61,30 @@ public sealed class CtrExperimentsController(ICtrExperimentRunner runner, ICtrRe
         return new CtrRunResponse(response.RunAt, response.QueryCount, response.ProductCount,
             response.IndexBuildMilliseconds, response.WarmupRuns, response.MeasuredRunsPerQuery,
             response.Parameters, response.Results, response.Latencies, Path.GetFileName(path), timer.ElapsedMilliseconds);
+    }
+
+    [HttpGet("summary")]
+    public ActionResult<ExperimentSummaryResponse> GetSummary()
+    {
+        var precision = precisionStore.GetLatest();
+        var ctr = store.GetLatest();
+        if (precision is null && ctr is null)
+            return Problem("Henüz deney çalıştırılmadı", statusCode: 404);
+        var precisionRows = (precision?.Results ?? []).ToDictionary(r => (r.Combination.Name, r.Mode));
+        var ctrRows = (ctr?.Results ?? []).ToDictionary(r => (r.Combination.Name, r.Mode));
+        var latencies = (ctr?.Latencies ?? []).ToDictionary(r => (r.CombinationName, r.Mode));
+        // Tam dış birleştirme: eksik deney tarafındaki metrikler null kalır.
+        var rows = precisionRows.Keys.Union(ctrRows.Keys).Select(key =>
+        {
+            precisionRows.TryGetValue(key, out var p);
+            ctrRows.TryGetValue(key, out var c);
+            latencies.TryGetValue(key, out var latency);
+            return new ExperimentSummaryRow(key.Name, key.Mode.ToString(),
+                (c?.Combination ?? p!.Combination).Weights, p?.MeanPrecisionAt5, p?.MeanPrecisionAt10,
+                c?.MeanEstimatedCtr, c?.MeanExpectedClicks, c?.MeanFirstResultCtr,
+                c is null ? null : latency?.MedianMs, c is null ? null : latency?.P95Ms);
+        }).OrderByDescending(r => r.EstimatedCtr).ToArray();
+        return new ExperimentSummaryResponse(precision?.RunAt, ctr?.RunAt, rows);
     }
 
     private static CtrExperimentResponse ToResponse(CtrExperimentResult result) => new(
