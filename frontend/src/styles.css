@@ -819,6 +819,28 @@ button:disabled {
   white-space: nowrap;
 }
 
+.search-card-match {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+}
+.search-match-label {
+  color: #52657a;
+  font-size: 0.75rem;
+}
+.search-weak-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  background: #f1f5f9;
+}
+.search-weak-info p { flex: 1 1 16rem; margin: 0; }
+@media (max-width: 40rem) {
+  .search-card-match { grid-column: 2 / -1; }
+}
+
 .search-suggestions {
   margin-top: 0.75rem;
 }
@@ -957,4 +979,38 @@ button:disabled {
 
 .precision-method li + li {
   margin-top: 0.375rem;
+}
+
+/* Analiz kartları dar ekranda tek sütuna iner; geniş tablolar kendi kutusunda kayar. */
+.analysis-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.analysis-page .panel,
+.analysis-page .precision-chart {
+  min-width: 0;
+}
+.analysis-page .precision-toggle {
+  flex-wrap: wrap;
+}
+.analysis-table th,
+.analysis-table td {
+  white-space: nowrap;
+}
+.analysis-table td {
+  font-weight: 400;
+}
+.analysis-table strong {
+  font-weight: 750;
+}
+.analysis-tooltip {
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  color: #0f172a;
+}
+@media (max-width: 64rem) {
+  .analysis-grid { grid-template-columns: minmax(0, 1fr); }
 }

@@ -27,6 +27,9 @@ export default function Header() {
           <NavLink to="/precision" className="nav-link">
             Precision
           </NavLink>
+          <NavLink to="/analysis" className="nav-link">
+            Analiz
+          </NavLink>
         </nav>
       </div>
     </header>

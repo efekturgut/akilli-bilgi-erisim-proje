@@ -11,6 +11,7 @@ import NoResults from '../features/search/NoResults.jsx'
 import SearchBar from '../features/search/SearchBar.jsx'
 import SearchResultCard from '../features/search/SearchResultCard.jsx'
 import { searchProducts } from '../features/search/searchApi.js'
+import { isWeakResultSet } from '../features/search/matchInfo.js'
 import { paramsToSearchState, searchStateToParams } from '../features/search/searchParams.js'
 
 const numberFormat = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 3 })
@@ -56,6 +57,14 @@ function SearchResults({ data, state, updateSearch }) {
 
   return (
     <>
+      {isWeakResultSet(data.items) && (
+        <div className="panel search-weak-info" role="status">
+          <p>Bu arama ve filtrelerle güçlü bir eşleşme bulunamadı. Sonuçlar yalnızca yorum veya açıklamalarda geçen ifadelere dayanıyor.</p>
+          {!isEmptyFilters(state.filters) && (
+            <button type="button" onClick={() => updateSearch({ filters: emptyFilters })}>Filtreleri temizle</button>
+          )}
+        </div>
+      )}
       {data.items.length === 0 ? (
         <p>Bu sayfada ürün yok.</p>
       ) : (
