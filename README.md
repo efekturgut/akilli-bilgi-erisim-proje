@@ -211,9 +211,12 @@ Kurulumdan sonra yeni bir terminal açın. İlk çalıştırmada paketler indiri
 ### 2. Projeyi indirme
 
 ```powershell
+cd $HOME
 git clone https://github.com/efekturgut/akilli-bilgi-erisim-proje.git
 cd akilli-bilgi-erisim-proje
 ```
+
+`cd $HOME` sizi kullanıcı klasörünüze götürür. Başka bir klasör de kullanabilirsiniz.
 
 ### 3. Backend (birinci terminal)
 
@@ -226,9 +229,10 @@ Paketler otomatik indirilir ve proje derlenir. `Now listening on: http://localho
 
 ### 4. Frontend (ikinci terminal)
 
-Yeni bir terminal açın ve `git clone` komutunu çalıştırdığınız klasöre gidin. Ardından:
+Yeni bir terminal açın. Projeyi başka bir klasöre indirdiyseniz `cd $HOME` yerine o klasöre gidin:
 
 ```powershell
+cd $HOME
 cd akilli-bilgi-erisim-proje/frontend
 npm.cmd install
 npm.cmd run dev
@@ -272,6 +276,7 @@ cd ..
 
 | Hata | Çözüm |
 |---|---|
+| `could not create work tree dir ... Permission denied` | Terminal `C:\WINDOWS\system32` gibi korumalı bir klasörde açılmış. `cd $HOME` yazıp `git clone` komutunu yeniden çalıştırın. |
 | `Failed to bind to address ... 5024: address already in use` | Port dolu. Açık kalmış backend terminalini `Ctrl+C` ile kapatın. Bulamazsanız aşağıdaki komutları kullanın. |
 | `Port 5173 is already in use` | Açık kalmış frontend terminalini aynı şekilde kapatın. |
 | `dotnet` komutu bulunamadı, `No .NET SDKs were found` veya `NETSDK1045` | .NET 10 SDK'yı kurup yeni terminal açın. `dotnet --list-sdks` çıktısında `10.0` ile başlayan bir satır olmalıdır. |
