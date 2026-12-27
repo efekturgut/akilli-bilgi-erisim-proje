@@ -76,7 +76,7 @@ export default function AnalysisPage() {
       <div className="precision-run">
         <button type="button" disabled={run.loading || !data} onClick={handleRun}>
           {run.loading ? 'Çalışıyor…' : 'CTR deneyini yeniden çalıştır'}</button>
-        <p className="precision-note">Sonuçlar experiments/ctr/ klasörüne yeni dosya olarak kaydedilir.</p>
+        <p className="precision-note">Sonuçlar experiments/ctr/ klasörüne tarihli yeni bir dosya olarak kaydedilir; latest.json ve CSV dosyalarının üzerine yazılır.</p>
         {run.savedFile && <p role="status">Kaydedildi: {run.savedFile} · {formatMs(run.elapsedMilliseconds)}</p>}
         {run.error && <p className="error-box" role="alert">{run.error.message}</p>}
       </div>

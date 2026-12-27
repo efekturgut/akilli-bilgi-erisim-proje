@@ -62,10 +62,11 @@ public sealed class RankingController(
         if (!weights.TryValidate(out var error))
             return Problem(error, statusCode: StatusCodes.Status400BadRequest);
 
-        // Yalnızca mod adlarını kabul et; Enum.TryParse sayısal değerleri de kabul eder.
+        // Yalnızca mod adlarını kabul et; Enum.TryParse "1" ve tanımsız "2" gibi sayıları da kabul eder.
         var mode = ZoneMatchMode.Proportional;
         if (request.Mode is not null
             && (!Enum.TryParse(request.Mode, ignoreCase: true, out mode)
+                || !Enum.IsDefined(mode)
                 || !string.Equals(request.Mode, mode.ToString(), StringComparison.OrdinalIgnoreCase)))
         {
             return Problem("Eşleşme modu Proportional veya Boolean olmalıdır.",

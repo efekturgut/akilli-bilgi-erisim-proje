@@ -54,7 +54,7 @@ export default function PrecisionPage() {
       <button type="button" onClick={handleRun} disabled={run.loading}>
         {run.loading ? 'Çalışıyor…' : 'Deneyi yeniden çalıştır'}
       </button>
-      <p className="precision-note">Sonuçlar experiments/precision/ klasörüne yeni dosya olarak kaydedilir.</p>
+      <p className="precision-note">Sonuçlar experiments/precision/ klasörüne tarihli yeni bir dosya olarak kaydedilir; latest.json ve CSV dosyalarının üzerine yazılır.</p>
       {run.savedFile && (
         <p role="status">Kaydedildi: {run.savedFile} · {numberFormat.format(run.elapsedMilliseconds)} ms</p>
       )}
