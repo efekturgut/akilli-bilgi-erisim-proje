@@ -61,7 +61,7 @@ function TextAnalysisSection() {
       })
       .catch((err) => {
         if (err.name === 'AbortError') return
-        setError(err.message || 'Metin analiz edilemedi.')
+        setError(err.detail || err.message || 'Metin analiz edilemedi.')
         setResult(null)
         setLoading(false)
       })

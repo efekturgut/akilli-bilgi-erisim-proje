@@ -82,6 +82,7 @@ public sealed class IndexController(
     // Enum.TryParse sayısal değerleri de kabul eder; URL'de yalnızca bölge adları geçerlidir.
     private static bool TryParseZone(string value, out Zone zone) =>
         Enum.TryParse(value, ignoreCase: true, out zone)
+        && Enum.IsDefined(zone)
         && string.Equals(value, zone.ToString(), StringComparison.OrdinalIgnoreCase);
 
     private ObjectResult InvalidZone() =>

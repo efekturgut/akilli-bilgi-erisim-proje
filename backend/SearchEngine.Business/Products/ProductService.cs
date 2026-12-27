@@ -1,3 +1,4 @@
+using SearchEngine.Business.Search;
 using SearchEngine.Core.Common;
 using SearchEngine.Core.Entities;
 using SearchEngine.Core.Interfaces;
@@ -32,8 +33,8 @@ public class ProductService : IProductService
         if (allowedIds is not null)
             all = all.Where(product => allowedIds.Contains(product.Id)).ToList();
 
-        // Offset sayfalama: (page - 1) * pageSize kadar ürün atlanır.
-        var items = all.Skip((page - 1) * pageSize).Take(pageSize).ToList();
+        // Offset sayfalama: (page - 1) * pageSize kadar ürün atlanır; çok büyük page boş liste verir.
+        var items = SearchPagination.Slice(all, page, pageSize);
 
         return new PagedResult<Product>
         {
