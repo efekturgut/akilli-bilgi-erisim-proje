@@ -50,10 +50,11 @@ public sealed class SearchQuery
 
     public SearchRequest? ToSearchRequest(out string? error)
     {
-        // Enum.TryParse sayısal değerleri de kabul ettiği için mod adını ayrıca karşılaştır.
+        // Enum.TryParse "1" ve tanımsız "2" gibi sayıları da kabul ettiği için mod adını ayrıca denetle.
         var mode = ZoneMatchMode.Proportional;
         if (Mode is not null
             && (!Enum.TryParse(Mode, ignoreCase: true, out mode)
+                || !Enum.IsDefined(mode)
                 || !string.Equals(Mode, mode.ToString(), StringComparison.OrdinalIgnoreCase)))
         {
             error = "Eşleşme modu Proportional veya Boolean olmalıdır.";

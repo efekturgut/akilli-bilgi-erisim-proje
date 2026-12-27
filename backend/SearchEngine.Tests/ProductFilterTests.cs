@@ -17,6 +17,7 @@ public class ProductFilterTests
     [InlineData(null, -1, null)]
     [InlineData(5000, 1000, null)]
     [InlineData(null, null, 6.0)]
+    [InlineData(null, null, double.NaN)]
     public void TryValidate_GecersizKriter_FalseVeMesajDoner(int? minPrice, int? maxPrice, double? minRating)
     {
         var filter = new ProductFilter { MinPrice = minPrice, MaxPrice = maxPrice, MinRating = minRating };

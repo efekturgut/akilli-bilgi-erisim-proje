@@ -67,6 +67,15 @@ public class ProductServiceTests
     }
 
     [Fact]
+    public void GetProducts_VeryLargePage_ReturnsNoItems()
+    {
+        var result = CreateService().GetProducts(page: int.MaxValue, pageSize: 100);
+
+        Assert.Empty(result.Items);
+        Assert.Equal(25, result.TotalCount);
+    }
+
+    [Fact]
     public void GetById_UnknownId_ReturnsNull()
     {
         Assert.Null(CreateService().GetById(999));

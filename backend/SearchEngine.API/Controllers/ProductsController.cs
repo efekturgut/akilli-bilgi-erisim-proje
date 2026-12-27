@@ -40,8 +40,9 @@ public sealed class ProductsController : ControllerBase
             MinPrice = minPrice,
             MaxPrice = maxPrice,
             MinRating = minRating,
-            Categories = categories,
-            Brands = brands
+            // "?category=" gibi boş değerler kriter sayılmaz (arama uç noktasıyla aynı davranış).
+            Categories = categories?.Where(value => !string.IsNullOrWhiteSpace(value)).ToArray(),
+            Brands = brands?.Where(value => !string.IsNullOrWhiteSpace(value)).ToArray()
         };
 
         if (!filter.TryValidate(out var error))

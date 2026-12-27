@@ -13,8 +13,8 @@ algoritmaları sıfırdan C# ile yazılmış bir arama motoru.
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-Web_API-512BD4?logo=dotnet&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-140_test-2EA44F)
-![Vitest](https://img.shields.io/badge/Vitest-67_test-2EA44F?logo=vitest&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-151_test-2EA44F)
+![Vitest](https://img.shields.io/badge/Vitest-71_test-2EA44F?logo=vitest&logoColor=white)
 
 <br>
 
@@ -60,7 +60,7 @@ Arama altyapısı (ön işleme, ters indeks, skorlama, filtreleme, değerlendirm
 - Title, Brand, Description, Review için ayrı indeksler
 - Postings list (ProductId'ye göre sıralı)
 - Terim frekansı (tf) ve belge frekansı (df)
-- Uygulama açılışında bir kez kurulur (~40 ms)
+- Uygulama açılışında bir kez kurulur (~36 ms)
 
 </td>
 </tr>
@@ -190,62 +190,109 @@ akilli-bilgi-erisim-proje/
 
 ## ✦ Kurulum
 
-> **Gereksinimler:** [.NET 10 SDK](https://dotnet.microsoft.com/) · [Node.js](https://nodejs.org/) 20.19+ veya 22.12+ · Git
+> **Not:** Proje Python değil, C# (.NET 10) ve React ile yazılmıştır. `requirements.txt` yerine backend bağımlılıkları `.csproj` dosyalarında, frontend bağımlılıkları `frontend/package.json` dosyasındadır. Sanal ortam, `.env`, ortam değişkeni, veritabanı veya ek veri indirme gerekmez; veri dosyaları repodaki `datasets/` klasöründedir.
 
-```bash
+Komutlar Windows PowerShell içindir. macOS/Linux'ta `npm.cmd` yerine `npm` yazın.
+
+### 1. Gerekli programlar
+
+| Program | Sürüm | İndirme | Kontrol komutu |
+|---|---|---|---|
+| Git | Güncel bir sürüm yeterli | [git-scm.com](https://git-scm.com/downloads) | `git --version` |
+| .NET SDK | 10.0 (yalnızca Runtime yetmez) | [dotnet.microsoft.com](https://dotnet.microsoft.com/download/dotnet/10.0) | `dotnet --list-sdks` |
+| Node.js (npm ile gelir) | 20.19+ veya 22.12+ | [nodejs.org](https://nodejs.org/) | `node -v` |
+
+Windows'ta .NET sayfasındaki **SDK** bölümünden **x64** yükleyiciyi, Node.js sayfasından
+**LTS** sürümünü indirin (ARM işlemcili bilgisayarda Arm64). Kurulumlarda varsayılan
+seçenekler yeterlidir.
+
+Kurulumdan sonra yeni bir terminal açın. İlk çalıştırmada paketler indirileceği için internet bağlantısı gerekir.
+
+### 2. Projeyi indirme
+
+```powershell
 git clone https://github.com/efekturgut/akilli-bilgi-erisim-proje.git
 cd akilli-bilgi-erisim-proje
 ```
 
-<table>
-<tr>
-<th>1 · Backend</th>
-<th>2 · Frontend (ayrı terminal)</th>
-</tr>
-<tr>
-<td>
+### 3. Backend (birinci terminal)
 
-```bash
+```powershell
 cd backend/SearchEngine.API
 dotnet run
 ```
 
-</td>
-<td>
+Paketler otomatik indirilir ve proje derlenir. `Now listening on: http://localhost:5024` satırı görününce backend hazırdır; bu terminali açık bırakın.
 
-```bash
+### 4. Frontend (ikinci terminal)
+
+Yeni bir terminal açın ve `git clone` komutunu çalıştırdığınız klasöre gidin. Ardından:
+
+```powershell
+cd akilli-bilgi-erisim-proje/frontend
+npm.cmd install
+npm.cmd run dev
+```
+
+Bu terminali de açık bırakın ve tarayıcıda **http://127.0.0.1:5173** adresini açın.
+
+### 5. Çalıştığını doğrulama
+
+1. `http://localhost:5024/api/health` adresi `{"status":"ok"}` döndürür.
+2. `http://127.0.0.1:5173` ana sayfasında "API bağlantısı kuruldu." yazar.
+3. "samsung kılıf" araması 252 sonuç verir.
+
+API dokümantasyonu (Swagger): `http://localhost:5024/swagger`
+
+### 6. Durdurma
+
+Her iki terminalde de `Ctrl+C` tuşlarına basın.
+
+### 7. Testler
+
+Önce çalışan uygulamayı durdurun. Komutları proje kök klasöründe (`akilli-bilgi-erisim-proje`) başlatın.
+
+Backend (151 test, xUnit):
+
+```powershell
+cd backend
+dotnet test
+cd ..
+```
+
+Frontend (71 test, Vitest; önce 4. adımdaki `npm.cmd install` yapılmış olmalıdır):
+
+```powershell
 cd frontend
-npm install
-npm run dev
+npm.cmd test
+cd ..
 ```
 
-</td>
-</tr>
-<tr>
-<td>API → <code>http://localhost:5024</code><br>Swagger → <code>http://localhost:5024/swagger</code></td>
-<td>Uygulama → <code>http://127.0.0.1:5173</code></td>
-</tr>
-</table>
+### 8. Sık hatalar
 
-Ürünler ve indeksler uygulama açılırken `datasets/` klasöründen bir kez yüklenir.
+| Hata | Çözüm |
+|---|---|
+| `Failed to bind to address ... 5024: address already in use` | Port dolu. Açık kalmış backend terminalini `Ctrl+C` ile kapatın. Bulamazsanız aşağıdaki komutları kullanın. |
+| `Port 5173 is already in use` | Açık kalmış frontend terminalini aynı şekilde kapatın. |
+| `dotnet` komutu bulunamadı, `No .NET SDKs were found` veya `NETSDK1045` | .NET 10 SDK'yı kurup yeni terminal açın. `dotnet --list-sdks` çıktısında `10.0` ile başlayan bir satır olmalıdır. |
+| `npm.cmd` bulunamadı veya Node sürümü uyarısı | Node.js'in uygun sürümünü kurup yeni terminal açın; `node -v` ile kontrol edin. |
+| `npm.ps1 cannot be loaded because running scripts is disabled` | `npm` yerine `npm.cmd` yazın. |
+| Arayüzde "API'ye ulaşılamadı." | Backend terminalinin açık olduğunu ve 5. bölümdeki health adresinin yanıt verdiğini kontrol edin. |
+| Vitest başlamıyor (VS Code terminali, küçük `c:\` sürücü harfi) | `frontend` klasörüne büyük harfli yoldan (`C:\...`) girip testi yeniden çalıştırın. |
 
-<details>
-<summary><b>Windows notları</b></summary>
+Portu kullanan programı bulmak için (5173 için numarayı değiştirin):
 
-- PowerShell `npm.ps1 cannot be loaded because running scripts is disabled` hatası verirse `npm` yerine `npm.cmd` kullanın (`npm.cmd install`, `npm.cmd run dev`) ya da yalnızca kendi kullanıcınız için:
-  ```powershell
-  Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-  ```
-- VS Code terminali sürücü harfini küçük (`c:\`) açtığında Vitest başlamayabilir. Frontend testlerini büyük harfli yoldan çalıştırın: `cd C:\...\frontend` → `npm test`.
-
-</details>
-
-### Testler
-
-```bash
-cd backend && dotnet test      # 140 test — xUnit
-cd frontend && npm test        # 67 test  — Vitest
+```powershell
+netstat -ano | findstr :5024
 ```
+
+Son sütundaki sayı PID'dir. Programın kapatılabileceğinden emin olduktan sonra `12345` yerine bu sayıyı yazın:
+
+```powershell
+taskkill /PID 12345 /F
+```
+
+### Test kapsamı
 
 Backend testleri ön işleme, ters indeks, skorlama, filtreleme (sınır değerleri dahil), gerçek bileşenlerle arama entegrasyonu, Precision@k, tıklama modeli, süre istatistikleri ve controller'ları kapsar.
 
@@ -329,8 +376,8 @@ xychart-beta
 > **Başlık en ayırt edici bölgedir.** Açıklama ve yorum ağırlığı arttıkça isabet düşer; varsayılan ağırlıklar en iyi sonuç değildir (başlık ağırlıklı kombinasyonlar P@5'i ~0.12 artırır).
 
 - **Mod etkisi:** Proportional genelde Boolean'dan iyidir; ancak gürültülü bölgeler ağır basınca Boolean daha iyidir (Açıklama ağırlıklı: Boolean P@10 0.54, Proportional 0.39).
-- **Sıra etkisi:** Tahmini CTR, Precision ile tutarlıdır ve P@10'un göremediği farkı yakalar. P@10'u eşit olan iki kombinasyondan Başlık+Marka, alakalı ürünü 1. sıraya daha sık koyar (ilk sonuç CTR 0.60 / 0.57).
-- **Performans:** Arama süresi ağırlık kombinasyonundan bağımsızdır; Proportional ~0.17–0.20 ms, Boolean ~0.13 ms (medyan). İndeks kurulumu ~35–60 ms.
+- **Sıra etkisi:** Proportional modda tahmini CTR, Precision ile tutarlıdır ve P@10'un göremediği farkı yakalar. P@10'u eşit olan iki kombinasyondan Başlık+Marka, alakalı ürünü 1. sıraya daha sık koyar (ilk sonuç CTR 0.60 / 0.57). Boolean modda bazı sorgular hiç sonuç döndürmez (varsayılan ağırlıklarda 18 sorgunun 4'ü); bu sorguların tahmini CTR'si 0 olduğundan iki modun CTR değerleri doğrudan karşılaştırılmamalıdır.
+- **Performans:** Arama süresi ağırlık kombinasyonundan bağımsızdır; Proportional ~0.17–0.20 ms, Boolean ~0.13 ms (medyan). İndeks kurulumu 35,5 ms (kayıtlı deneyde üç kurulumun medyanı).
 - **Hata analizi:** "iphone" ve "1tb ssd" sorgularında birden fazla bölgede eşleşen aksesuar/dizüstü bilgisayarlar öne geçer; "oyuncu monitör" sorgusunda kök bulma olmadığı için "monitör" ile "monitörü" eşleşmez.
 
 <details>
@@ -364,7 +411,9 @@ Gerçek marka ve model adlarından şablonla, sabit seed ile üretilmiş **sente
 - Veri seti sentetiktir; şablonla üretilen açıklamalar açıklama bölgesinin sonuçlarını etkileyebilir.
 - Alakalılık etiketleri insan değerlendirmesiyle değil, açık kurallarla üretilmiştir; başlık/marka kullanan kurallar bu bölgelere hafif avantaj sağlayabilir.
 - 18 sorgu ile küçük farklar istatistiksel olarak anlamlı değildir.
+- 5 sorguda 10'dan az alakalı ürün vardır (6–9); bu sorgularda P@10 en fazla 0,6–0,9 olabilir.
 - Kök bulma (stemming) uygulanmamıştır; Türkçe ekler eşleşmeyi etkileyebilir.
+- Türkçe karakterler stop-word kontrolünden önce katlandığı için "ön" → "on" (İngilizce stop-word) olur ve silinir; "şu" → "su" olduğundan "su" kelimesi de silinir.
 - Weighted Zone Score terimin bölgede bulunup bulunmadığına bakar; tf-idf kullanılmadığından çok sayıda eşit skor oluşur.
 
 </details>
@@ -430,7 +479,7 @@ gitGraph
 ```
 
 - **Branch'ler:** `main` (kararlı sürüm) · `develop` (geliştirme) · `feature/*` (her modül için bir branch)
-- Modüller sırayla geliştirilmiş; her modül Pull Request ile diğer ekip üyesinin incelemesinden geçerek `develop`'a merge edilmiştir.
+- Modüller sırayla geliştirilmiş; her modül Pull Request ile `develop`'a merge edilmiştir.
 - Commit mesajları `tip(kapsam): açıklama` biçimindedir, örn. `feat(indexing): bölgesel ters indeks ve sorgu servisi eklendi`.
 
 ---

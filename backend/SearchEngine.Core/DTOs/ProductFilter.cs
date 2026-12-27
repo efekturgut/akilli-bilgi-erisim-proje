@@ -37,7 +37,7 @@ public class ProductFilter
             error = "En yüksek fiyat negatif olamaz.";
         else if (MinPrice > MaxPrice) // İkisi de doluysa karşılaştırılır; biri null ise false döner.
             error = "En düşük fiyat, en yüksek fiyattan büyük olamaz.";
-        else if (MinRating is < 0 or > 5)
+        else if (MinRating is not (null or (>= 0 and <= 5))) // Bu desen NaN değerini de reddeder.
             error = "En düşük puan 0 ile 5 arasında olmalıdır.";
         else
             error = null;
